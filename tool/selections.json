@@ -1,0 +1,574 @@
+[
+  {
+    "format": 1,
+    "member": "EPUB/en-1.xhtml",
+    "source_sha256": "f9a9bc95e54d092ef1dae841313f7f2bc2d5b138876063f962d2b1c7f2dcc0c7",
+    "language": "en",
+    "mathcat": "0.7.7",
+    "report": {
+      "blocks": 1,
+      "formulas": 6,
+      "neutral_formulas": 0,
+      "stops": 0,
+      "calls": 0,
+      "cache_hits": 12
+    },
+    "paragraphs": [
+      {
+        "id": "en-1-p17",
+        "pieces": [
+          {
+            "prose": "Theorem 3. “The first, second, and fourth cases can occur only if "
+          },
+          {
+            "key": "f18b67ca02b693339b981f5858b192f9b0f56cbc4e98cc2af782499f17706fa1",
+            "number": 1,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>λ</mi></math>",
+            "listen": "lambda",
+            "detail": "lambda",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": " has the form "
+          },
+          {
+            "key": "02f42114ccba5795f546ba096b63e19d74301cb5c6b4a287db3d26fdef38bc65",
+            "number": 2,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>8</mn><mi>n</mi><mo lspace=\"0.2222em\" rspace=\"0.2222em\">+</mo><mn>1</mn></math>",
+            "listen": "8 n plus 1",
+            "detail": "8 n plus 1",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": "; for the other forms of the number "
+          },
+          {
+            "key": "0720590ce962601c44d7e909e106d4d6979bd59badfa1f5c6f4b740ad88f2dd9",
+            "number": 3,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>λ</mi></math>",
+            "listen": "lambda",
+            "detail": "lambda",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": ", "
+          },
+          {
+            "key": "3231317d6f25dbaf4f538679947df121c555f0503d87779227248fdea147b381",
+            "number": 4,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>8</mn><mi>n</mi><mo lspace=\"0.2222em\" rspace=\"0.2222em\">+</mo><mn>3</mn></math>",
+            "listen": "8 n plus 3",
+            "detail": "8 n plus 3",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": ", "
+          },
+          {
+            "key": "5681279543ff7ecf405668f937c316e1be73a1f5debc171131e828d412e2c7c5",
+            "number": 5,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>8</mn><mi>n</mi><mo lspace=\"0.2222em\" rspace=\"0.2222em\">+</mo><mn>5</mn></math>",
+            "listen": "8 n plus 5",
+            "detail": "8 n plus 5",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": ", and "
+          },
+          {
+            "key": "cc22d0ce235fd80f626c8f34f262993b9cbff671076f7caa3d52f38045076c3b",
+            "number": 6,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>8</mn><mi>n</mi><mo lspace=\"0.2222em\" rspace=\"0.2222em\">+</mo><mn>7</mn></math>",
+            "listen": "8 n plus 7",
+            "detail": "8 n plus 7",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": ", only the third case can occur.” "
+          }
+        ],
+        "flags": [],
+        "skipped_markers": [
+          "la"
+        ],
+        "blocked": false,
+        "listen": "Theorem 3. “The first, second, and fourth cases can occur only if lambda has the form 8 n plus 1; for the other forms of the number lambda, 8 n plus 3, 8 n plus 5, and 8 n plus 7, only the third case can occur.”",
+        "detail": "Theorem 3. “The first, second, and fourth cases can occur only if lambda has the form 8 n plus 1; for the other forms of the number lambda, 8 n plus 3, 8 n plus 5, and 8 n plus 7, only the third case can occur.”"
+      }
+    ],
+    "title": "The four cases",
+    "author": "Ernst Eduard Kummer",
+    "context": "Theorem 3 in the first paper. Listen for the one form that permits cases one, two and four.",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kummer",
+    "source": "Kummer_Papers_on_the_Theory_of_Numbers_original_and_English.epub",
+    "intro": "Ernst Eduard Kummer. The four cases.",
+    "name_ipa": "ˈɛɹnst ˈeɪduːɑɹt kˈʊmɚ"
+  },
+  {
+    "format": 1,
+    "member": "EPUB/en-F01.xhtml",
+    "source_sha256": "fc238f6299d2a2bf9a12138eb3478d2c6643fb28a6ee54cc97c737a31b4d4a61",
+    "language": "en",
+    "mathcat": "0.7.7",
+    "report": {
+      "blocks": 1,
+      "formulas": 4,
+      "neutral_formulas": 0,
+      "stops": 0,
+      "calls": 0,
+      "cache_hits": 8
+    },
+    "paragraphs": [
+      {
+        "id": "en-F01-p8",
+        "pieces": [
+          {
+            "prose": "The investigation cannot be carried further without making some additional restrictive assumptions about the quantities "
+          },
+          {
+            "key": "a2251af7eff58e283a874633bbffa23e1d7a44f7f9081461dda7ced99cc84d06",
+            "number": 1,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>a</mi><mn>0</mn></msub></math>",
+            "listen": "eigh sub 0",
+            "detail": "eigh sub 0",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": ", "
+          },
+          {
+            "key": "6d5b8a58ebf021bbc79772f2d00931ac8d45e3d2401a359ceae6c75f463179ca",
+            "number": 2,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>a</mi><mn>1</mn></msub></math>",
+            "listen": "eigh sub 1",
+            "detail": "eigh sub 1",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": ", "
+          },
+          {
+            "key": "bd9f4656f329dd5396ebb6158e29041d41bb1c5a346889d2edeee9005fa64214",
+            "number": 3,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo lspace=\"0em\" rspace=\"0em\">…</mo></math>",
+            "listen": "and so on",
+            "detail": "dot dot dot",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": ". I will therefore suppose, to begin with, that the series "
+          },
+          {
+            "key": "c36e7fd3c43737b1700bbc5bb3d18bb8c7b1f4b738106e43d28e14e93bab5f33",
+            "number": 4,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo lspace=\"0em\" rspace=\"0.1667em\">∑</mo><msub><mi>a</mi><mi>ν</mi></msub></math>",
+            "listen": "the sum of eigh sub nu",
+            "detail": "the sum of eigh sub nu",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": " is unconditionally convergent. "
+          }
+        ],
+        "flags": [],
+        "skipped_markers": [
+          "de"
+        ],
+        "blocked": false,
+        "listen": "The investigation cannot be carried further without making some additional restrictive assumptions about the quantities eigh sub 0, eigh sub 1, and so on. I will therefore suppose, to begin with, that the series the sum of eigh sub nu is unconditionally convergent.",
+        "detail": "The investigation cannot be carried further without making some additional restrictive assumptions about the quantities eigh sub 0, eigh sub 1, dot dot dot. I will therefore suppose, to begin with, that the series the sum of eigh sub nu is unconditionally convergent."
+      }
+    ],
+    "title": "Convergence",
+    "author": "Georg Frobenius",
+    "context": "Opening paper on expansions in series. Listen for the assumption he makes about the sum.",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/frobenius",
+    "source": "Frobenius_Mathematical_Papers_1871-1917_original_and_English.epub",
+    "intro": "Georg Frobenius. Convergence.",
+    "name_ipa": "ɡˈeɪɔɹɡ fɹoʊbˈeɪniəs"
+  },
+  {
+    "format": 1,
+    "member": "EPUB/en-1-1-1.xhtml",
+    "source_sha256": "47ec3e051c3645e5920458419882c5cef94b5ed82836611fbe8ed64cde3ba09e",
+    "language": "en",
+    "mathcat": "0.7.7",
+    "report": {
+      "blocks": 1,
+      "formulas": 3,
+      "neutral_formulas": 0,
+      "stops": 0,
+      "calls": 0,
+      "cache_hits": 6
+    },
+    "paragraphs": [
+      {
+        "id": "en-1-1-1-p5",
+        "pieces": [
+          {
+            "prose": "The following line of reasoning leads to some irrational invariants, and in particular to the simplest ones. Rational functions of the roots of the equation "
+          },
+          {
+            "key": "3eae692647aace524fd5e3ca5b0026724f662571e165d0c9fdd1d24cfbf0d1de",
+            "number": 1,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>f</mi><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mn>0</mn></math>",
+            "listen": "f equals 0",
+            "detail": "f is equal to 0",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": " are also rational in the coefficients "
+          },
+          {
+            "key": "64825d830376500ed7a874f6c971b006debb315921e5ce451c85508e7eefa4ac",
+            "number": 2,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>a</mi></math>",
+            "listen": "eigh",
+            "detail": "eigh",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": ", "
+          },
+          {
+            "key": "fc35f28404b8d37246d84924e645967e357cf9fbf0ddcc6ee7dfccc89f428375",
+            "number": 3,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi><mo lspace=\"0.1667em\" rspace=\"0em\">…</mo></math>",
+            "listen": "b and so on",
+            "detail": "b dot dot dot",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": " only if they involve the roots symmetrically. So if we can form rational but nonsymmetric combinations of the roots that have the property of invariance, they will certainly be quantities of the kind we have described. "
+          }
+        ],
+        "flags": [],
+        "skipped_markers": [
+          "de"
+        ],
+        "blocked": false,
+        "listen": "The following line of reasoning leads to some irrational invariants, and in particular to the simplest ones. Rational functions of the roots of the equation f equals 0 are also rational in the coefficients eigh, b and so on only if they involve the roots symmetrically. So if we can form rational but nonsymmetric combinations of the roots that have the property of invariance, they will certainly be quantities of the kind we have described.",
+        "detail": "The following line of reasoning leads to some irrational invariants, and in particular to the simplest ones. Rational functions of the roots of the equation f is equal to 0 are also rational in the coefficients eigh, b dot dot dot only if they involve the roots symmetrically. So if we can form rational but nonsymmetric combinations of the roots that have the property of invariance, they will certainly be quantities of the kind we have described."
+      }
+    ],
+    "title": "Symmetric functions",
+    "author": "Felix Klein and Robert Fricke",
+    "context": "Elliptic modular functions, volume I. The authors ask which combinations of roots to look for.",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/klein-fricke",
+    "source": "Klein_Fricke_Elliptic_Modular_Functions_original_and_English.epub",
+    "intro": "Felix Klein and Robert Fricke. Symmetric functions.",
+    "name_ipa": "fˈeɪlɪks klˈaɪn ænd ɹˈɑːbɚt fɹˈɪkə"
+  },
+  {
+    "format": 1,
+    "member": "EPUB/en-E52.xhtml",
+    "source_sha256": "cf1c8ff10de0737f4ae704ceb4db5e306ca2a70de1feadbe1b7faaff80c7b327",
+    "language": "en",
+    "mathcat": "0.7.7",
+    "report": {
+      "blocks": 1,
+      "formulas": 1,
+      "neutral_formulas": 0,
+      "stops": 0,
+      "calls": 0,
+      "cache_hits": 2
+    },
+    "paragraphs": [
+      {
+        "id": "en-E52-p15",
+        "pieces": [
+          {
+            "prose": "I will now give the principal proofs that have so far been put forward for the value of the integral "
+          },
+          {
+            "key": "8b2353f061e72576d77f10e4aaf48d4655acfcccefffbaf42e309b18c0641d55",
+            "number": 1,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>B</mi></math>",
+            "listen": "capital b",
+            "detail": "capital b",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": ". It will be enough, however, to sketch how they proceed and to go into detail only where a more rigorous justification seems necessary. "
+          }
+        ],
+        "flags": [],
+        "skipped_markers": [
+          "de"
+        ],
+        "blocked": false,
+        "listen": "I will now give the principal proofs that have so far been put forward for the value of the integral capital b. It will be enough, however, to sketch how they proceed and to go into detail only where a more rigorous justification seems necessary.",
+        "detail": "I will now give the principal proofs that have so far been put forward for the value of the integral capital b. It will be enough, however, to sketch how they proceed and to go into detail only where a more rigorous justification seems necessary."
+      }
+    ],
+    "title": "The plan of proof",
+    "author": "Richard Dedekind",
+    "context": "The Eulerian integrals paper. Listen for when he intends to go into detail.",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind-papers",
+    "source": "Dedekind_Papers_and_Reviews_1852-1912_original_and_English.epub",
+    "intro": "Richard Dedekind. The plan of proof.",
+    "name_ipa": "ɹˈɪtʃɚd dˈeɪdəkɪnt"
+  },
+  {
+    "format": 1,
+    "member": "EPUB/en-V71.xhtml",
+    "source_sha256": "759bd234399f87765f16929798d5ea9b06148850a9ec3340f316c571b10ed707",
+    "language": "en",
+    "mathcat": "0.7.7",
+    "report": {
+      "blocks": 1,
+      "formulas": 3,
+      "neutral_formulas": 0,
+      "stops": 0,
+      "calls": 1,
+      "cache_hits": 5
+    },
+    "paragraphs": [
+      {
+        "id": "en-V71-p27",
+        "pieces": [
+          {
+            "prose": "Thus if, for example, "
+          },
+          {
+            "key": "91fe4cee49e8153333acc20a43ae63300eb6f4a3f4115302c138034d6b28ef09",
+            "number": 1,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>α</mi></math>",
+            "listen": "alpha",
+            "detail": "alpha",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": " is an integer and "
+          },
+          {
+            "key": "e448ace0497f258e4057fcd675e98fefdab25c4be29e482a931f06f64fe70e58",
+            "number": 2,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>r</mi></math>",
+            "listen": "r",
+            "detail": "r",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": " is any positive rational number (integral or fractional), then "
+          },
+          {
+            "key": "261c2444ccdb7944473544d90d30bf60e233a99dd865bbc3f9c2c3e34d61dd05",
+            "number": 3,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>α</mi><mi>r</mi></msup></math>",
+            "listen": "alpha to the power of r",
+            "detail": "alpha superscript r",
+            "roles": [
+              "power"
+            ],
+            "flags": [],
+            "evidence": "Dedekind, Tenth Supplement, paragraphs 21 and 25–27. Positive rational power after the root argument for algebraic integers."
+          },
+          {
+            "prose": " is also an integer (cf. § 5, 4). "
+          }
+        ],
+        "flags": [],
+        "skipped_markers": [
+          "de"
+        ],
+        "blocked": false,
+        "listen": "Thus if, for example, alpha is an integer and r is any positive rational number (integral or fractional), then alpha to the power of r is also an integer (cf. § 5, 4).",
+        "detail": "Thus if, for example, alpha is an integer and r is any positive rational number (integral or fractional), then alpha superscript r is also an integer (cf. § 5, 4)."
+      }
+    ],
+    "title": "A rational power",
+    "author": "Richard Dedekind",
+    "context": "Tenth Supplement. Dedekind specifies six paragraphs earlier that here he calls all algebraic integers simply integers.",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind-ideals",
+    "source": "Dedekind_Ideals_Fields_Modules_1863-1905_original_and_English.epub",
+    "intro": "Richard Dedekind. A rational power. Here, integer means algebraic integer.",
+    "name_ipa": "ɹˈɪtʃɚd dˈeɪdəkɪnt"
+  },
+  {
+    "format": 1,
+    "member": "EPUB/en-C84.xhtml",
+    "source_sha256": "c021efbb704a3514bdfe611da918f71aff894479ed63cd96c456454f472d942b",
+    "language": "en",
+    "mathcat": "0.7.7",
+    "report": {
+      "blocks": 1,
+      "formulas": 10,
+      "neutral_formulas": 0,
+      "stops": 0,
+      "calls": 5,
+      "cache_hits": 21
+    },
+    "paragraphs": [
+      {
+        "id": "en-C84-p57",
+        "pieces": [
+          {
+            "prose": "Let "
+          },
+          {
+            "key": "f0f09fdd8b03f1f8a943bd254741252c2874750b822ac833912bc34e5f74b398",
+            "number": 1,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>f</mi><mo lspace=\"0em\" rspace=\"0em\">′</mo></msup></math>",
+            "listen": "f prime",
+            "detail": "f prime",
+            "roles": [
+              "prime"
+            ],
+            "flags": []
+          },
+          {
+            "prose": " be a variable that takes all the values of the interval "
+          },
+          {
+            "key": "6586760e3b3895dd805a7adcd2edf9f7cd05560b7fb9c7319e8d6aa3501342d3",
+            "number": 2,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo stretchy=\"false\">(</mo><mn>0</mn><mo lspace=\"0.1667em\" rspace=\"0.1667em\">…</mo><msub><mi>ε</mi><mn>1</mn></msub><mo stretchy=\"false\">)</mo></math>",
+            "listen": "from 0 to epsilon sub 1",
+            "detail": "open parenthesis, 0 dot dot dot epsilon sub 1; close parenthesis",
+            "roles": [],
+            "flags": [],
+            "evidence": "This sentence explicitly specifies the interval and treats inclusion of its endpoints separately. Preserve the surrounding wording."
+          },
+          {
+            "prose": " with the sole exception of the endpoint "
+          },
+          {
+            "key": "5c0f4cb983c5fbef53000d8d02a5fecda0168d55ec4f0ecc6612758a818d152c",
+            "number": 3,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>ε</mi><mn>1</mn></msub></math>",
+            "listen": "epsilon sub 1",
+            "detail": "epsilon sub 1",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": "; let "
+          },
+          {
+            "key": "708553395ef3eacd4b821b705418e3171d34ee196cdbda47515d642c6111851a",
+            "number": 4,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>f</mi><mrow><mo stretchy=\"false\">(</mo><mi>ν</mi><mo stretchy=\"false\">)</mo></mrow></msup></math>",
+            "listen": "f with index nu",
+            "detail": "f superscript parenthesized nu",
+            "roles": [
+              "index"
+            ],
+            "flags": [],
+            "evidence": "Cantor, 1878, after F, paragraphs 56–57. These raised arguments select auxiliary variables with separately prescribed intervals."
+          },
+          {
+            "prose": ", for "
+          },
+          {
+            "key": "a759f7b46dc6969ca2b768c76ef8fac8658d735d44f4385104b3c73a011a59d0",
+            "number": 5,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>ν</mi><mo lspace=\"0.2778em\" rspace=\"0.2778em\">&gt;</mo><mn>1</mn></math>",
+            "listen": "nu is greater than 1",
+            "detail": "nu is greater than 1",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": ", be a variable that is to take all the values of the interval "
+          },
+          {
+            "key": "038ff3d8d393e6286aabd65fef0a529d617c64773e7340dd66ccd6b503088208",
+            "number": 6,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo stretchy=\"false\">(</mo><msub><mi>ε</mi><mrow><mi>ν</mi><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>1</mn></mrow></msub><mo lspace=\"0.1667em\" rspace=\"0.1667em\">…</mo><msub><mi>ε</mi><mi>ν</mi></msub><mo stretchy=\"false\">)</mo></math>",
+            "listen": "from epsilon sub nu minus 1 end subscript to epsilon sub nu",
+            "detail": "open parenthesis; epsilon sub nu minus 1 end sub; dot dot dot epsilon sub nu; close parenthesis",
+            "roles": [],
+            "flags": [],
+            "evidence": "This sentence explicitly specifies the interval and treats inclusion of its endpoints separately. Preserve the surrounding wording."
+          },
+          {
+            "prose": " except the two endpoints "
+          },
+          {
+            "key": "dd30b1bf8e864f9306adc27f4696bd6f589fd0e670796ae4aba47a79e163b08f",
+            "number": 7,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>ε</mi><mrow><mi>ν</mi><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>1</mn></mrow></msub></math>",
+            "listen": "epsilon sub nu minus 1 end subscript",
+            "detail": "epsilon sub nu minus 1 end sub",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": " and "
+          },
+          {
+            "key": "87884845bbf4adae80cc06ef022946ab156fcb067b6dbeb8f9042d304f31b2c2",
+            "number": 8,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>ε</mi><mi>ν</mi></msub></math>",
+            "listen": "epsilon sub nu",
+            "detail": "epsilon sub nu",
+            "roles": [],
+            "flags": []
+          },
+          {
+            "prose": "; and let "
+          },
+          {
+            "key": "39ad5264e7b2424a1468b200645dff87b08ab56a5c225afb22ed969d53ced29e",
+            "number": 9,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>x</mi><mrow><mo stretchy=\"false\">(</mo><mn>2</mn><mi>ν</mi><mo stretchy=\"false\">)</mo></mrow></msup></math>",
+            "listen": "x with index 2 nu",
+            "detail": "x superscript, open parenthesis 2 nu close parenthesis",
+            "roles": [
+              "index"
+            ],
+            "flags": [],
+            "evidence": "Cantor, 1878, after F, paragraphs 56–57. These raised arguments select auxiliary variables with separately prescribed intervals."
+          },
+          {
+            "prose": " be a variable that takes all the values of the interval "
+          },
+          {
+            "key": "d46fa6fc2157e40b92aa99cf55f6496bf32809b5e4b585d46bed805a296537bf",
+            "number": 10,
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo stretchy=\"false\">(</mo><msub><mi>ε</mi><mrow><mn>2</mn><mi>ν</mi><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>1</mn></mrow></msub><mo lspace=\"0.1667em\" rspace=\"0.1667em\">…</mo><msub><mi>ε</mi><mrow><mn>2</mn><mi>ν</mi></mrow></msub><mo stretchy=\"false\">)</mo></math>",
+            "listen": "from epsilon sub 2 nu minus 1 end subscript to epsilon sub 2 nu end subscript",
+            "detail": "open parenthesis; epsilon sub 2 nu minus 1 end sub; dot dot dot, epsilon sub 2 nu end sub; close parenthesis",
+            "roles": [],
+            "flags": [],
+            "evidence": "This sentence explicitly specifies the interval and treats inclusion of its endpoints separately. Preserve the surrounding wording."
+          },
+          {
+            "prose": " without exception. "
+          }
+        ],
+        "flags": [],
+        "skipped_markers": [
+          "de"
+        ],
+        "blocked": false,
+        "listen": "Let f prime be a variable that takes all the values of the interval from 0 to epsilon sub 1 with the sole exception of the endpoint epsilon sub 1; let f with index nu, for nu is greater than 1, be a variable that is to take all the values of the interval from epsilon sub nu minus 1 end subscript to epsilon sub nu except the two endpoints epsilon sub nu minus 1 end subscript and epsilon sub nu; and let x with index 2 nu be a variable that takes all the values of the interval from epsilon sub 2 nu minus 1 end subscript to epsilon sub 2 nu end subscript without exception.",
+        "detail": "Let f prime be a variable that takes all the values of the interval open parenthesis, 0 dot dot dot epsilon sub 1; close parenthesis with the sole exception of the endpoint epsilon sub 1; let f superscript parenthesized nu, for nu is greater than 1, be a variable that is to take all the values of the interval open parenthesis; epsilon sub nu minus 1 end sub; dot dot dot epsilon sub nu; close parenthesis except the two endpoints epsilon sub nu minus 1 end sub and epsilon sub nu; and let x superscript, open parenthesis 2 nu close parenthesis be a variable that takes all the values of the interval open parenthesis; epsilon sub 2 nu minus 1 end sub; dot dot dot, epsilon sub 2 nu end sub; close parenthesis without exception."
+      }
+    ],
+    "title": "An indexed variable",
+    "author": "Georg Cantor",
+    "context": "After theorem F. Cantor names a family of variables. Listen for which endpoints are included.",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/cantor",
+    "source": "Cantor_Papers_1867-1899_original_and_English.epub",
+    "intro": "Georg Cantor. An indexed variable.",
+    "name_ipa": "ɡˈeɪɔɹɡ kˈæntɔɹ"
+  }
+]

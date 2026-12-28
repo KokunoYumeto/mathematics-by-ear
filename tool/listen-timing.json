@@ -1,0 +1,150 @@
+{
+  "mode": "listen",
+  "config": [
+    "fbae9257e1e05ffc727e951ef9b9c98418e6d79f1c9b6b13bd59f5c9028a1478",
+    "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+    "af_heart",
+    "en-us",
+    0.95,
+    0.135,
+    0.32,
+    "1.32.0"
+  ],
+  "audio": "aefe45756919b0dcbf31fed37d7ab9bf93081220cacf87806e36c7548443bf50",
+  "timeline": [
+    {
+      "selection": 0,
+      "ref": "intro",
+      "start": 0.0,
+      "end": 3.2553,
+      "tts": "Ernst Eduard Kummer. The four cases."
+    },
+    {
+      "selection": 0,
+      "ref": "en-1-p17",
+      "start": 3.2553,
+      "end": 4.6757,
+      "tts": "Theorem 3."
+    },
+    {
+      "selection": 0,
+      "ref": "en-1-p17",
+      "start": 4.6757,
+      "end": 19.664,
+      "tts": "The first, second, and fourth cases can occur only if lambda has the form 8 en plus 1; for the other forms of the number lambda, 8 en plus 3, 8 en plus 5, and 8 en plus 7, only the third case can occur."
+    },
+    {
+      "selection": 1,
+      "ref": "intro",
+      "start": 19.664,
+      "end": 22.834,
+      "tts": "Georg Frobenius. Convergence."
+    },
+    {
+      "selection": 1,
+      "ref": "en-F01-p8",
+      "start": 22.834,
+      "end": 32.873,
+      "tts": "The investigation cannot be carried further without making some additional restrictive assumptions about the quantities eigh sub 0, eigh sub 1, and so on."
+    },
+    {
+      "selection": 1,
+      "ref": "en-F01-p8",
+      "start": 32.873,
+      "end": 39.7547,
+      "tts": "I will therefore suppose, to begin with, that the series the sum of eigh sub new is unconditionally convergent."
+    },
+    {
+      "selection": 2,
+      "ref": "intro",
+      "start": 39.7547,
+      "end": 43.906,
+      "tts": "Felix Klein and Robert Fricke. Symmetric functions."
+    },
+    {
+      "selection": 2,
+      "ref": "en-1-1-1-p5",
+      "start": 43.906,
+      "end": 50.5957,
+      "tts": "The following line of reasoning leads to some irrational invariants, and in particular to the simplest ones."
+    },
+    {
+      "selection": 2,
+      "ref": "en-1-1-1-p5",
+      "start": 50.5957,
+      "end": 62.1493,
+      "tts": "Rational functions of the roots of the equation f equals 0 are also rational in the coefficients eigh, bee and so on only if they involve the roots symmetrically."
+    },
+    {
+      "selection": 2,
+      "ref": "en-1-1-1-p5",
+      "start": 62.1493,
+      "end": 72.3377,
+      "tts": "So if we can form rational but nonsymmetric combinations of the roots that have the property of invariance, they will certainly be quantities of the kind we have described."
+    },
+    {
+      "selection": 3,
+      "ref": "intro",
+      "start": 72.3377,
+      "end": 75.4223,
+      "tts": "Richard Dedekind. The plan of proof."
+    },
+    {
+      "selection": 3,
+      "ref": "en-E52-p15",
+      "start": 75.4223,
+      "end": 82.3467,
+      "tts": "I will now give the principal proofs that have so far been put forward for the value of the integral capital bee."
+    },
+    {
+      "selection": 3,
+      "ref": "en-E52-p15",
+      "start": 82.3467,
+      "end": 90.871,
+      "tts": "It will be enough, however, to sketch how they proceed and to go into detail only where a more rigorous justification seems necessary."
+    },
+    {
+      "selection": 4,
+      "ref": "intro",
+      "start": 90.871,
+      "end": 97.113,
+      "tts": "Richard Dedekind. A rational power. Here, integer means algebraic integer."
+    },
+    {
+      "selection": 4,
+      "ref": "en-V71-p27",
+      "start": 97.113,
+      "end": 110.5653,
+      "tts": "Thus if, for example, alpha is an integer and are is any positive rational number (integral or fractional), then alpha to the power of are is also an integer (compare section 5, item 4)."
+    },
+    {
+      "selection": 5,
+      "ref": "intro",
+      "start": 110.5653,
+      "end": 113.778,
+      "tts": "Georg Cantor. An indexed variable."
+    },
+    {
+      "selection": 5,
+      "ref": "en-C84-p57",
+      "start": 113.778,
+      "end": 124.4143,
+      "tts": "Let f prime be a variable that takes all the values of the interval from 0 to epsilon sub 1 with the sole exception of the endpoint epsilon sub 1;"
+    },
+    {
+      "selection": 5,
+      "ref": "en-C84-p57",
+      "start": 124.4143,
+      "end": 142.4747,
+      "tts": "let f with index new, for new is greater than 1, be a variable that is to take all the values of the interval from epsilon sub new minus 1 end subscript to epsilon sub new except the two endpoints epsilon sub new minus 1 end subscript and epsilon sub new;"
+    },
+    {
+      "selection": 5,
+      "ref": "en-C84-p57",
+      "start": 142.4747,
+      "end": 155.8843,
+      "tts": "and let ex with index 2 new be a variable that takes all the values of the interval from epsilon sub 2 new minus 1 end subscript to epsilon sub 2 new end subscript without exception."
+    }
+  ],
+  "cache_hits": 12
+}

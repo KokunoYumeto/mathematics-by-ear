@@ -1,0 +1,224 @@
+[
+  [
+    "prime-claude",
+    "kokoro",
+    "en",
+    "b equals the fraction with numerator nu minus mu and denominator 2 plus b prime"
+  ],
+  [
+    "prime-mathcat",
+    "kokoro",
+    "en",
+    "b is equal to; the fraction with numerator; nu minus mu; and denominator 2; plus b prime"
+  ],
+  [
+    "prime-guided",
+    "kokoro",
+    "en",
+    "bee is equal to; the fraction with numerator; new minus mew; and denominator 2; end fraction; plus bee prime"
+  ],
+  [
+    "prime-en",
+    "piper",
+    "en",
+    "b is equal to; the fraction with numerator; nu minus mu; and denominator 2; end fraction; plus b prime"
+  ],
+  [
+    "prime-direct",
+    "kokoro",
+    "en",
+    "b is equal to; the fraction with numerator; nu minus mu; and denominator 2; end fraction; plus b prime"
+  ],
+  [
+    "prime-de",
+    "piper",
+    "de",
+    "b ist gleich; der bruch mit zähler; nü minus mü; und nenner 2; ende des bruchs; plus b strich"
+  ],
+  [
+    "prime-fr",
+    "piper",
+    "fr",
+    "b est égal à; la fraction avec numérateur; nû moins mû; et dénominateur 2; fin de fraction; plus b prime"
+  ],
+  [
+    "prime-es",
+    "piper",
+    "es",
+    "b es igual a; la fracción con numerador; ny menos my; y denominador 2; fin de fracción; más b prima"
+  ],
+  [
+    "case-claude",
+    "kokoro",
+    "en",
+    "Indeed, let m and w be any two mutually exclusive characters. We consider a totality M of elements"
+  ],
+  [
+    "case-mathcat",
+    "kokoro",
+    "en",
+    "Indeed, let m and w be any two mutually exclusive characters. We consider a totality cap m of elements"
+  ],
+  [
+    "case-guided",
+    "kokoro",
+    "en",
+    "Indeed, let em and double you be any two mutually exclusive characters. We consider a totality capital em of elements"
+  ],
+  [
+    "labels-claude",
+    "kokoro",
+    "en",
+    "The elements of M include, for example, the following three: 3 lines. Line 1: E superscript one equals open parenthesis m, m, m, m, dot dot dot close parenthesis"
+  ],
+  [
+    "labels-mathcat",
+    "kokoro",
+    "en",
+    "The elements of cap m include, for example, the following three: 3 lines; line 1; cap e raised to the cap i power; is equal to; open paren; m comma, m comma, m comma, m comma, dot dot dot; close paren"
+  ],
+  [
+    "labels-guided",
+    "kokoro",
+    "en",
+    "The elements of capital em include, for example, the following three: 3 lines; line 1; capital ee with label 1; is equal to; open parenthesis; em comma, em comma, em comma, em comma, dot dot dot; close parenthesis"
+  ],
+  [
+    "diagonal-claude",
+    "kokoro",
+    "en",
+    "Thus if a sub nu, nu equals m, then b sub nu equals w, and if a sub nu, nu equals w, then b sub nu equals m."
+  ],
+  [
+    "diagonal-mathcat",
+    "kokoro",
+    "en",
+    "Thus if eigh sub nu comma, nu end sub; is equal to m, then b sub nu, is equal to w, and if eigh sub nu comma, nu end sub; is equal to w, then b sub nu, is equal to m."
+  ],
+  [
+    "diagonal-guided",
+    "kokoro",
+    "en",
+    "Thus if eigh sub new comma, new end sub; is equal to em, then bee sub new, is equal to double you, and if eigh sub new comma, new end sub; is equal to double you, then bee sub new, is equal to em."
+  ],
+  [
+    "integral-claude",
+    "kokoro",
+    "en",
+    "phi of b equals the integral from 0 to infinity of the fraction with numerator 1 minus x to the mu-th power and denominator 1 minus x to the nu-th power x raised to the b minus 1 power, d x"
+  ],
+  [
+    "integral-mathcat",
+    "kokoro",
+    "en",
+    "phi of b is equal to; the integral from 0, to infinity of; the fraction with numerator; 1 minus x to the mu-th power; and denominator 1 minus x to the nu-th power; times, x raised to the b minus 1 power, d x"
+  ],
+  [
+    "integral-guided",
+    "kokoro",
+    "en",
+    "fye of bee is equal to; the integral from 0, to infinity of; the fraction with numerator; 1 minus ex to the power of mew; and denominator 1 minus ex to the power of new; end fraction; times, ex raised to the bee minus 1 power, dee ex"
+  ],
+  [
+    "interval-claude",
+    "kokoro",
+    "en",
+    "Let L, for example, be a linear continuum, say the totality of all real numerical magnitudes z that are greater than or equal to 0 and is less than or equal to 1."
+  ],
+  [
+    "interval-mathcat",
+    "kokoro",
+    "en",
+    "Let cap l, for example, be a linear continuum, say the totality of all real numerical magnitudes z that are greater than over equal to 0 and less than over equal to 1."
+  ],
+  [
+    "interval-guided",
+    "kokoro",
+    "en",
+    "Let capital ell, for example, be a linear continuum, say the totality of all real numerical magnitudes zee that are greater than or equal to 0 and less than or equal to 1."
+  ],
+  [
+    "function-claude",
+    "kokoro",
+    "en",
+    "f of x equals phi of x, z"
+  ],
+  [
+    "function-mathcat",
+    "kokoro",
+    "en",
+    "f of x is equal to; phi of, open paren x comma, z, close paren"
+  ],
+  [
+    "function-guided",
+    "kokoro",
+    "en",
+    "f of ex is equal to; fye of, open parenthesis ex comma, zee, close parenthesis"
+  ],
+  [
+    "function-en",
+    "piper",
+    "en",
+    "f of x is equal to; phi of, open paren x comma, z, close paren"
+  ],
+  [
+    "function-direct",
+    "kokoro",
+    "en",
+    "f of x is equal to; phi of, open paren x comma, z, close paren"
+  ],
+  [
+    "function-de",
+    "piper",
+    "de",
+    "f von x ist gleich; phi von, klammer auf x komma z, klammer zu"
+  ],
+  [
+    "function-fr",
+    "piper",
+    "fr",
+    "f de x est égal à; phi de, parenthèse gauche, x virgule, z, parenthèse droite"
+  ],
+  [
+    "function-es",
+    "piper",
+    "es",
+    "f de x es igual a; phi de, se abren paréntesis, x coma, z, se cierran paréntesis"
+  ],
+  [
+    "index-claude",
+    "kokoro",
+    "en",
+    "f superscript nu"
+  ],
+  [
+    "index-mathcat",
+    "kokoro",
+    "en",
+    "f raised to the open paren nu close paren power"
+  ],
+  [
+    "index-guided",
+    "kokoro",
+    "en",
+    "f with index new"
+  ],
+  [
+    "derivative-claude",
+    "kokoro",
+    "en",
+    "phi double prime of b"
+  ],
+  [
+    "derivative-mathcat",
+    "kokoro",
+    "en",
+    "phi double prime, of b"
+  ],
+  [
+    "derivative-guided",
+    "kokoro",
+    "en",
+    "fye double prime, of bee"
+  ]
+]

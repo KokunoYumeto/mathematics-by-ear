@@ -1,0 +1,123 @@
+{
+  "totals": {
+    "matches": 231416,
+    "unique": 76879,
+    "scripts": 96014,
+    "unique_scripts": 13846,
+    "kinds": {
+      "other": 30978,
+      "digits": 16511,
+      "combined": 17589,
+      "primes": 27951,
+      "parenthesized": 2871,
+      "roman": 16,
+      "star etc": 98
+    },
+    "unique_within": 80929
+  },
+  "books": [
+    {
+      "name": "Kummer_Papers_on_the_Theory_of_Numbers_original_and_English.epub",
+      "sha": "ce95d9b2d47058c58341da0b7cde06e830e1dd9b6ad3471627b0f482a3302600",
+      "occurrences": 30909,
+      "unique": 10687,
+      "scripts": 19270,
+      "unique_scripts": 3007,
+      "kinds": {
+        "other": 12398,
+        "digits": 4092,
+        "combined": 1364,
+        "primes": 1351,
+        "parenthesized": 62,
+        "roman": 3
+      },
+      "docs": 67
+    },
+    {
+      "name": "Klein_Fricke_Elliptic_Modular_Functions_original_and_English.epub",
+      "sha": "5f8003d23ffe57618ea765e9d85971c12e44a367feca7b9485c320516b71a9c5",
+      "occurrences": 44870,
+      "unique": 11670,
+      "scripts": 15331,
+      "unique_scripts": 3025,
+      "kinds": {
+        "digits": 4921,
+        "primes": 2942,
+        "combined": 4240,
+        "other": 2910,
+        "parenthesized": 314,
+        "roman": 4
+      },
+      "docs": 90
+    },
+    {
+      "name": "Cantor_Papers_1867-1899_original_and_English.epub",
+      "sha": "a8fbb63473bd21d9bfe878483bbdecd52875edcfc75f29b5092e0b27dfa0ba5f",
+      "occurrences": 13458,
+      "unique": 4552,
+      "scripts": 5574,
+      "unique_scripts": 755,
+      "kinds": {
+        "digits": 264,
+        "combined": 322,
+        "primes": 3521,
+        "other": 746,
+        "parenthesized": 704,
+        "roman": 7,
+        "star etc": 10
+      },
+      "docs": 50
+    },
+    {
+      "name": "Frobenius_Mathematical_Papers_1871-1917_original_and_English.epub",
+      "sha": "4a2047c50d960561f6eb7ebcf6dc7a92336b5e0f767f92344f6a214bbb7ffe18",
+      "occurrences": 90581,
+      "unique": 38062,
+      "scripts": 36233,
+      "unique_scripts": 5928,
+      "kinds": {
+        "other": 10548,
+        "digits": 4708,
+        "primes": 10866,
+        "combined": 8599,
+        "parenthesized": 1511,
+        "roman": 1
+      },
+      "docs": 192
+    },
+    {
+      "name": "Dedekind_Ideals_Fields_Modules_1863-1905_original_and_English.epub",
+      "sha": "d9eb18b9052cef02b78e795a7b56f4c335d26c468a21fc6f04751726a502c35d",
+      "occurrences": 45959,
+      "unique": 13698,
+      "scripts": 16372,
+      "unique_scripts": 2437,
+      "kinds": {
+        "primes": 7975,
+        "digits": 1921,
+        "other": 3427,
+        "combined": 2729,
+        "parenthesized": 231,
+        "star etc": 88,
+        "roman": 1
+      },
+      "docs": 81
+    },
+    {
+      "name": "Dedekind_Papers_and_Reviews_1852-1912_original_and_English.epub",
+      "sha": "cad9e48af2ec8209e7218964ce8c04a14f72d5115aac1f3b70fcdb1b39a9ff0d",
+      "occurrences": 5639,
+      "unique": 2260,
+      "scripts": 3234,
+      "unique_scripts": 594,
+      "kinds": {
+        "combined": 335,
+        "other": 949,
+        "primes": 1296,
+        "digits": 605,
+        "parenthesized": 49
+      },
+      "docs": 22
+    }
+  ]
+}

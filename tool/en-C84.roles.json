@@ -1,0 +1,26 @@
+{
+  "708553395ef3eacd4b821b705418e3171d34ee196cdbda47515d642c6111851a": {
+    "roles": [
+      "index"
+    ],
+    "evidence": "Cantor, 1878, after F, paragraphs 56–57. These raised arguments select auxiliary variables with separately prescribed intervals."
+  },
+  "39ad5264e7b2424a1468b200645dff87b08ab56a5c225afb22ed969d53ced29e": {
+    "roles": [
+      "index"
+    ],
+    "evidence": "Cantor, 1878, after F, paragraphs 56–57. These raised arguments select auxiliary variables with separately prescribed intervals."
+  },
+  "6586760e3b3895dd805a7adcd2edf9f7cd05560b7fb9c7319e8d6aa3501342d3": {
+    "meaning": "endpoints",
+    "evidence": "This sentence explicitly specifies the interval and treats inclusion of its endpoints separately. Preserve the surrounding wording."
+  },
+  "038ff3d8d393e6286aabd65fef0a529d617c64773e7340dd66ccd6b503088208": {
+    "meaning": "endpoints",
+    "evidence": "This sentence explicitly specifies the interval and treats inclusion of its endpoints separately. Preserve the surrounding wording."
+  },
+  "d46fa6fc2157e40b92aa99cf55f6496bf32809b5e4b585d46bed805a296537bf": {
+    "meaning": "endpoints",
+    "evidence": "This sentence explicitly specifies the interval and treats inclusion of its endpoints separately. Preserve the surrounding wording."
+  }
+}

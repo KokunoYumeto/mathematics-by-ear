@@ -1,0 +1,34 @@
+[
+  {
+    "name": "libmathcat_py-64-3.13-win.zip",
+    "folder": "mc",
+    "url": "https://github.com/daisy/MathCATForPython/releases/download/V0.7.7/libmathcat_py-64-3.13-win.zip",
+    "size": 1620661,
+    "sha256": "6e3b8a42ea22b3fc57213bf6593afc0b490ca1033be5ffb8044d0ae60674fd85",
+    "upstream_digest": true
+  },
+  {
+    "name": "Rules.zip",
+    "folder": "mc",
+    "url": "https://github.com/daisy/MathCATForPython/releases/download/V0.7.7/Rules.zip",
+    "size": 1556401,
+    "sha256": "f61dd275428176e5a20fd3f61161f8a891d35e102c1bdcc5e457e1eb698501b7",
+    "upstream_digest": true
+  },
+  {
+    "name": "voices-v1.0.bin",
+    "folder": "ko",
+    "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+    "size": 28214398,
+    "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+    "upstream_digest": false
+  },
+  {
+    "name": "q8.onnx",
+    "folder": "ko",
+    "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/onnx/model_quantized.onnx",
+    "size": 92361116,
+    "sha256": "fbae9257e1e05ffc727e951ef9b9c98418e6d79f1c9b6b13bd59f5c9028a1478",
+    "upstream_digest": true
+  }
+]

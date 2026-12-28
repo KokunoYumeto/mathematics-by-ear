@@ -1,0 +1,122 @@
+{
+  "protocol": "bounded labels only",
+  "model": "Ministral-3-8B-Reasoning-2512-Q8_0.gguf",
+  "model_sha": "74f522753b525457b74777811f0d23ca0a29ebc88c5ba54596f2f823be07e561",
+  "runner": "llama.cpp_b13731",
+  "duration": 46.1,
+  "score": 12,
+  "rows": [
+    {
+      "id": "01",
+      "expression": "E^{II}",
+      "context": "The elements of M include, for example, the following three: E^I=(m,m,m,...), E^II=(w,w,w,...), E^III=(m,w,m,w,...).",
+      "answer": "INDEX",
+      "key": "LABEL",
+      "source": "Cantor 1892"
+    },
+    {
+      "id": "02",
+      "expression": "x^{mu}",
+      "context": "phi(b) is the integral from zero to infinity of ((1-x^mu)/(1-x^nu)) x^(b-1) dx. b, mu and nu denote arbitrary real constants.",
+      "answer": "POWER",
+      "key": "POWER",
+      "source": "Dedekind 1852"
+    },
+    {
+      "id": "03",
+      "expression": "b'",
+      "context": "Set b=(nu-mu)/2+b′, differentiate with respect to b′, and set b′=0.",
+      "answer": "PRIME",
+      "key": "PRIME",
+      "source": "Dedekind 1852"
+    },
+    {
+      "id": "04",
+      "expression": "f^{(nu)}",
+      "context": "Let f^{(nu)}, for nu>1, be a variable that takes all values of the interval (epsilon_{nu-1},epsilon_nu) except its endpoints.",
+      "answer": "INDEX",
+      "key": "INDEX",
+      "source": "Cantor 1878"
+    },
+    {
+      "id": "05",
+      "expression": "phi double prime in phi″(b)",
+      "context": "To decide on a maximum or minimum we have to form the second derivative phi″(b).",
+      "answer": "DERIVATIVE",
+      "key": "DERIVATIVE",
+      "source": "Dedekind 1852"
+    },
+    {
+      "id": "06",
+      "expression": "X^2",
+      "context": "After reducing the general equation by a rational substitution to the form X^2=A Y^2 + B Z^2 ...",
+      "answer": "POWER",
+      "key": "POWER",
+      "source": "Cantor 1867"
+    },
+    {
+      "id": "07",
+      "expression": "x^{IV}",
+      "context": "We introduce certain auxiliary variables f′, f″, ..., f^{(nu)}, ... and x″, x^{IV}, ..., x^{(2nu)}, ... . Let x^{(2nu)} be a variable that takes all the values in the indicated interval.",
+      "answer": "INDEX",
+      "key": "INDEX",
+      "source": "Cantor 1878"
+    },
+    {
+      "id": "08",
+      "expression": "x^{b-1}",
+      "context": "In the integrand ((1-x^mu)/(1-x^nu)) x^{b-1} dx, b, mu and nu denote arbitrary real constants.",
+      "answer": "POWER",
+      "key": "POWER",
+      "source": "Dedekind 1852"
+    },
+    {
+      "id": "09",
+      "expression": "f^{(nu)}",
+      "context": "There is no surrounding text or definition.",
+      "answer": "UNKNOWN",
+      "key": "UNKNOWN",
+      "source": "control"
+    },
+    {
+      "id": "10",
+      "expression": "f^{(nu)}",
+      "context": "Successive differentiation of f gives f prime through f^{(nu)}, the derivative of order nu.",
+      "answer": "DERIVATIVE",
+      "key": "DERIVATIVE",
+      "source": "control"
+    },
+    {
+      "id": "11",
+      "expression": "f^{(nu)}",
+      "context": "Take the product of nu copies of the number f. We denote the result by f^{(nu)}, putting the exponent in parentheses.",
+      "answer": "UNKNOWN",
+      "key": "POWER",
+      "source": "control"
+    },
+    {
+      "id": "12",
+      "expression": "P^{IV}",
+      "context": "There is no surrounding text or definition.",
+      "answer": "UNKNOWN",
+      "key": "UNKNOWN",
+      "source": "control"
+    },
+    {
+      "id": "13",
+      "expression": "T^2",
+      "context": "The four maps in the list are named T^1, T^2, T^3, T^4 in order. The second map sends zero to one.",
+      "answer": "LABEL",
+      "key": "LABEL",
+      "source": "control"
+    },
+    {
+      "id": "14",
+      "expression": "g^{-1}",
+      "context": "There is no surrounding text or definition.",
+      "answer": "UNKNOWN",
+      "key": "UNKNOWN",
+      "source": "control"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+[
+  {
+    "book": "Cantor_Papers_1867-1899_original_and_English.epub",
+    "section": "en-C84",
+    "sha": "c021efbb704a3514bdfe611da918f71aff894479ed63cd96c456454f472d942b",
+    "blocks": 89,
+    "formulas": 523,
+    "neutral_formulas": 29,
+    "stops": 4,
+    "calls": 156,
+    "cache_hits": 884,
+    "total_in_source": 523,
+    "issues": {
+      "other check": 10,
+      "Unclassified combined script or accent": 3,
+      "neutral": 29,
+      "Check img content separately": 1
+    },
+    "passages_with_stop": 4
+  },
+  {
+    "book": "Cantor_Papers_1867-1899_original_and_English.epub",
+    "section": "en-J01",
+    "sha": "bbf241a7e8fb5d7ea47ffec79bef63f9fde1b652c0305daaa75ff36f1f557fbd",
+    "blocks": 22,
+    "formulas": 119,
+    "neutral_formulas": 1,
+    "stops": 0,
+    "calls": 38,
+    "cache_hits": 200,
+    "total_in_source": 119,
+    "issues": {
+      "neutral": 1
+    },
+    "passages_with_stop": 0
+  },
+  {
+    "book": "Dedekind_Ideals_Fields_Modules_1863-1905_original_and_English.epub",
+    "section": "en-V71",
+    "sha": "759bd234399f87765f16929798d5ea9b06148850a9ec3340f316c571b10ed707",
+    "blocks": 75,
+    "formulas": 857,
+    "neutral_formulas": 64,
+    "stops": 4,
+    "calls": 341,
+    "cache_hits": 1365,
+    "total_in_source": 857,
+    "issues": {
+      "other check": 20,
+      "neutral": 64,
+      "Nested or malformed raised mark": 4
+    },
+    "passages_with_stop": 4
+  },
+  {
+    "book": "Dedekind_Papers_and_Reviews_1852-1912_original_and_English.epub",
+    "section": "en-E52",
+    "sha": "cf1c8ff10de0737f4ae704ceb4db5e306ca2a70de1feadbe1b7faaff80c7b327",
+    "blocks": 45,
+    "formulas": 573,
+    "neutral_formulas": 71,
+    "stops": 0,
+    "calls": 286,
+    "cache_hits": 860,
+    "total_in_source": 573,
+    "issues": {
+      "neutral": 71,
+      "other check": 11
+    },
+    "passages_with_stop": 0
+  },
+  {
+    "book": "Frobenius_Mathematical_Papers_1871-1917_original_and_English.epub",
+    "section": "en-F01",
+    "sha": "fc238f6299d2a2bf9a12138eb3478d2c6643fb28a6ee54cc97c737a31b4d4a61",
+    "blocks": 49,
+    "formulas": 661,
+    "neutral_formulas": 44,
+    "stops": 5,
+    "calls": 253,
+    "cache_hits": 1067,
+    "total_in_source": 661,
+    "issues": {
+      "other check": 4,
+      "Check sup content separately": 4,
+      "neutral": 44,
+      "Nested or malformed raised mark": 1
+    },
+    "passages_with_stop": 3
+  },
+  {
+    "book": "Kummer_Papers_on_the_Theory_of_Numbers_original_and_English.epub",
+    "section": "en-1",
+    "sha": "f9a9bc95e54d092ef1dae841313f7f2bc2d5b138876063f962d2b1c7f2dcc0c7",
+    "blocks": 25,
+    "formulas": 352,
+    "neutral_formulas": 140,
+    "stops": 2,
+    "calls": 147,
+    "cache_hits": 553,
+    "total_in_source": 352,
+    "issues": {
+      "neutral": 140,
+      "other check": 2,
+      "Nested or malformed raised mark": 2
+    },
+    "passages_with_stop": 1
+  },
+  {
+    "book": "Klein_Fricke_Elliptic_Modular_Functions_original_and_English.epub",
+    "section": "en-1-1-1",
+    "sha": "47ec3e051c3645e5920458419882c5cef94b5ed82836611fbe8ed64cde3ba09e",
+    "blocks": 87,
+    "formulas": 611,
+    "neutral_formulas": 89,
+    "stops": 7,
+    "calls": 172,
+    "cache_hits": 1040,
+    "total_in_source": 611,
+    "issues": {
+      "neutral": 89,
+      "other check": 9,
+      "Requires separate reading of this construct": 2,
+      "Nested or malformed raised mark": 3,
+      "Check sup content separately": 2
+    },
+    "passages_with_stop": 6
+  }
+]

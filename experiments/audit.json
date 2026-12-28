@@ -1,0 +1,3047 @@
+{
+  "version": "0.7.7",
+  "languages": [
+    "de",
+    "el",
+    "en",
+    "en-gb",
+    "es",
+    "fi",
+    "fr",
+    "hu",
+    "id",
+    "nb",
+    "pl",
+    "pt",
+    "ru",
+    "sv",
+    "vi",
+    "zh",
+    "zh-tw"
+  ],
+  "style": "ClearSpeak",
+  "braille_code": "Nemeth",
+  "rows": [
+    {
+      "key": [
+        "en",
+        "en-J01-p5",
+        0
+      ],
+      "default": "1",
+      "adapted": "1",
+      "nemeth": "⠼⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1</mn></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p5",
+        1
+      ],
+      "default": "2",
+      "adapted": "2",
+      "nemeth": "⠼⠆",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>2</mn></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p5",
+        2
+      ],
+      "default": "3",
+      "adapted": "3",
+      "nemeth": "⠼⠒",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>3</mn></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p5",
+        3
+      ],
+      "default": "nu",
+      "adapted": "nu",
+      "nemeth": "⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>ν</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p5",
+        4
+      ],
+      "default": "1",
+      "adapted": "1",
+      "nemeth": "⠼⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1</mn></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p5",
+        5
+      ],
+      "default": "2",
+      "adapted": "2",
+      "nemeth": "⠼⠆",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>2</mn></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p5",
+        6
+      ],
+      "default": "3",
+      "adapted": "3",
+      "nemeth": "⠼⠒",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>3</mn></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p5",
+        7
+      ],
+      "default": "nu",
+      "adapted": "nu",
+      "nemeth": "⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>ν</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p5",
+        8
+      ],
+      "default": "open paren, alpha dot dot dot beta; close paren",
+      "adapted": "open paren, alpha dot dot dot beta; close paren",
+      "nemeth": "⠷⠨⠁⠀⠄⠄⠄⠀⠨⠃⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo stretchy=\"false\">(</mo><mi>α</mi><mo lspace=\"0.1667em\" rspace=\"0.1667em\">…</mo><mi>β</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p5",
+        9
+      ],
+      "default": "omega sub 1; comma, omega sub 2; comma, dot dot dot comma, omega sub nu; comma, dot dot dot",
+      "adapted": "omega sub 1; comma, omega sub 2; comma, dot dot dot comma, omega sub nu; comma, dot dot dot",
+      "nemeth": "⠨⠺⠂⠠⠀⠨⠺⠆⠠⠀⠄⠄⠄⠠⠀⠨⠺⠰⠨⠝⠠⠀⠄⠄⠄⠸⠲",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>ω</mi><mn>1</mn></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><msub><mi>ω</mi><mn>2</mn></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo lspace=\"0.1667em\" rspace=\"0.1667em\">,</mo><msub><mi>ω</mi><mi>ν</mi></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo lspace=\"0.1667em\" rspace=\"0em\">.</mo></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p7",
+        0
+      ],
+      "default": "m",
+      "adapted": "m",
+      "nemeth": "⠰⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>m</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p7",
+        1
+      ],
+      "default": "w",
+      "adapted": "w",
+      "nemeth": "⠰⠺",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>w</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p7",
+        2
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p7",
+        3
+      ],
+      "default": "cap e is equal to; open paren; x sub 1, comma, x sub 2, comma, dot dot dot comma, x sub nu, comma, dot dot dot; close paren",
+      "adapted": "cap e is equal to; open paren; x sub 1, comma, x sub 2, comma, dot dot dot comma, x sub nu, comma, dot dot dot; close paren",
+      "nemeth": "⠠⠑⠀⠨⠅⠀⠷⠭⠂⠠⠀⠭⠆⠠⠀⠄⠄⠄⠠⠀⠭⠰⠨⠝⠠⠀⠄⠄⠄⠾⠠",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>E</mi><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mn>1</mn></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><msub><mi>x</mi><mn>2</mn></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo lspace=\"0.1667em\" rspace=\"0.1667em\">,</mo><msub><mi>x</mi><mi>ν</mi></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">,</mo></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p7",
+        4
+      ],
+      "default": "x sub 1",
+      "adapted": "x sub 1",
+      "nemeth": "⠭⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>x</mi><mn>1</mn></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p7",
+        5
+      ],
+      "default": "x sub 2",
+      "adapted": "x sub 2",
+      "nemeth": "⠭⠆",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>x</mi><mn>2</mn></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p7",
+        6
+      ],
+      "default": "x sub nu",
+      "adapted": "x sub nu",
+      "nemeth": "⠭⠰⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>x</mi><mi>ν</mi></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p7",
+        7
+      ],
+      "default": "m",
+      "adapted": "m",
+      "nemeth": "⠰⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>m</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p7",
+        8
+      ],
+      "default": "w",
+      "adapted": "w",
+      "nemeth": "⠰⠺",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>w</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p7",
+        9
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p7",
+        10
+      ],
+      "default": "cap e",
+      "adapted": "cap e",
+      "nemeth": "⠰⠠⠑",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>E</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p8",
+        0
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p8",
+        1
+      ],
+      "default": "3 lines; line 1;  cap e raised to the  cap i power; is equal to; open paren; m comma, m comma, m comma, m comma, dot dot dot; close paren; comma; line 2;  cap e raised to the II power; is equal to; open paren; w comma, w comma, w comma, w comma, dot dot dot; close paren; comma; line 3;  cap e raised to the III power; is equal to; open paren; m comma, w comma, m comma, w comma, dot dot dot; close paren; dot",
+      "adapted": "3 lines; line 1;  cap e with label 1; is equal to; open paren; m comma, m comma, m comma, m comma, dot dot dot; close paren; comma; line 2;  cap e with label 2; is equal to; open paren; w comma, w comma, w comma, w comma, dot dot dot; close paren; comma; line 3;  cap e with label 3; is equal to; open paren; m comma, w comma, m comma, w comma, dot dot dot; close paren; dot",
+      "nemeth": "⠠⠑⠘⠠⠊⠀⠨⠅⠀⠷⠍⠠⠀⠍⠠⠀⠍⠠⠀⠍⠠⠀⠄⠄⠄⠾⠠⠀⣍⠠⠑⠘⠠⠠⠊⠊⠀⠨⠅⠀⠷⠺⠠⠀⠺⠠⠀⠺⠠⠀⠺⠠⠀⠄⠄⠄⠾⠠⠀⣍⠠⠑⠘⠠⠠⠊⠊⠊⠀⠨⠅⠀⠷⠍⠠⠀⠺⠠⠀⠍⠠⠀⠺⠠⠀⠄⠄⠄⠾⠸⠲",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable displaystyle=\"true\"><mtr><mtd><msup><mi>E</mi><mrow><mtext>I</mtext></mrow></msup></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">,</mo></mtd></mtr><mtr><mtd><msup><mi>E</mi><mrow><mtext>II</mtext></mrow></msup></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">,</mo></mtd></mtr><mtr><mtd><msup><mi>E</mi><mrow><mtext>III</mtext></mrow></msup></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">.</mo></mtd></mtr></mtable></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p8",
+        2
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p8",
+        3
+      ],
+      "default": "1",
+      "adapted": "1",
+      "nemeth": "⠼⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1</mn></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p8",
+        4
+      ],
+      "default": "2",
+      "adapted": "2",
+      "nemeth": "⠼⠆",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>2</mn></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p8",
+        5
+      ],
+      "default": "nu",
+      "adapted": "nu",
+      "nemeth": "⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>ν</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p10",
+        0
+      ],
+      "default": "cap e sub 1",
+      "adapted": "cap e sub 1",
+      "nemeth": "⠠⠑⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>E</mi><mn>1</mn></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p10",
+        1
+      ],
+      "default": "cap e sub 2",
+      "adapted": "cap e sub 2",
+      "nemeth": "⠠⠑⠆",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>E</mi><mn>2</mn></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p10",
+        2
+      ],
+      "default": "cap e sub nu",
+      "adapted": "cap e sub nu",
+      "nemeth": "⠠⠑⠰⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>E</mi><mi>ν</mi></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p10",
+        3
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p10",
+        4
+      ],
+      "default": "cap e sub 0",
+      "adapted": "cap e sub 0",
+      "nemeth": "⠠⠑⠴",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>E</mi><mn>0</mn></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p10",
+        5
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p10",
+        6
+      ],
+      "default": "cap e sub nu",
+      "adapted": "cap e sub nu",
+      "nemeth": "⠠⠑⠰⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>E</mi><mi>ν</mi></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p11",
+        0
+      ],
+      "default": "5 lines; line 1;  cap e sub 1; is equal to; open paren; eigh sub 1 comma, 1 end sub; comma; eigh sub 1 comma, 2 end sub; comma, dot dot dot comma; eigh sub 1 comma, nu end sub; comma, dot dot dot; close paren; comma; line 2;  cap e sub 2; is equal to; open paren; eigh sub 2 comma, 1 end sub; comma; eigh sub 2 comma, 2 end sub; comma, dot dot dot comma; eigh sub 2 comma, nu end sub; comma, dot dot dot; close paren; comma; line 3; dot dot dot; line 4;  cap e sub mu; is equal to; open paren; eigh sub mu comma, 1 end sub; comma; eigh sub mu comma, 2 end sub; comma, dot dot dot comma; eigh sub mu comma, nu end sub; comma, dot dot dot; close paren; dot; line 5; dot dot dot dot",
+      "adapted": "5 lines; line 1;  cap e sub 1; is equal to; open paren; eigh sub 1 comma, 1 end sub; comma; eigh sub 1 comma, 2 end sub; comma, dot dot dot comma; eigh sub 1 comma, nu end sub; comma, dot dot dot; close paren; comma; line 2;  cap e sub 2; is equal to; open paren; eigh sub 2 comma, 1 end sub; comma; eigh sub 2 comma, 2 end sub; comma, dot dot dot comma; eigh sub 2 comma, nu end sub; comma, dot dot dot; close paren; comma; line 3; dot dot dot; line 4;  cap e sub mu; is equal to; open paren; eigh sub mu comma, 1 end sub; comma; eigh sub mu comma, 2 end sub; comma, dot dot dot comma; eigh sub mu comma, nu end sub; comma, dot dot dot; close paren; dot; line 5; dot dot dot dot",
+      "nemeth": "⠠⠑⠂⠀⠨⠅⠀⠷⠁⠰⠂⠪⠂⠠⠀⠁⠰⠂⠪⠆⠠⠀⠄⠄⠄⠠⠀⠁⠰⠂⠪⠨⠝⠠⠀⠄⠄⠄⠾⠠⠀⣍⠠⠑⠆⠀⠨⠅⠀⠷⠁⠰⠆⠪⠂⠠⠀⠁⠰⠆⠪⠆⠠⠀⠄⠄⠄⠠⠀⠁⠰⠆⠪⠨⠝⠠⠀⠄⠄⠄⠾⠠⠀⣍⠀⠿⠀⠄⠄⠄⠀⣍⠠⠑⠰⠨⠍⠀⠨⠅⠀⠷⠁⠰⠨⠍⠪⠂⠠⠀⠁⠰⠨⠍⠪⠆⠠⠀⠄⠄⠄⠠⠀⠁⠰⠨⠍⠪⠨⠝⠠⠀⠄⠄⠄⠾⠸⠲⠀⣍⠀⠿⠀⠄⠄⠄⠸⠲",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable displaystyle=\"true\"><mtr><mtd><msub><mi>E</mi><mn>1</mn></msub></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><msub><mi>a</mi><mrow><mn>1</mn><mo lspace=\"0em\" rspace=\"0em\">,</mo><mn>1</mn></mrow></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><msub><mi>a</mi><mrow><mn>1</mn><mo lspace=\"0em\" rspace=\"0em\">,</mo><mn>2</mn></mrow></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo lspace=\"0.1667em\" rspace=\"0.1667em\">,</mo><msub><mi>a</mi><mrow><mn>1</mn><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>ν</mi></mrow></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">,</mo></mtd></mtr><mtr><mtd><msub><mi>E</mi><mn>2</mn></msub></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><msub><mi>a</mi><mrow><mn>2</mn><mo lspace=\"0em\" rspace=\"0em\">,</mo><mn>1</mn></mrow></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><msub><mi>a</mi><mrow><mn>2</mn><mo lspace=\"0em\" rspace=\"0em\">,</mo><mn>2</mn></mrow></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo lspace=\"0.1667em\" rspace=\"0.1667em\">,</mo><msub><mi>a</mi><mrow><mn>2</mn><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>ν</mi></mrow></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">,</mo></mtd></mtr><mtr><mtd/><mtd><mi/><mo lspace=\"0.1667em\" rspace=\"0em\">…</mo></mtd></mtr><mtr><mtd><msub><mi>E</mi><mi>μ</mi></msub></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><msub><mi>a</mi><mrow><mi>μ</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mn>1</mn></mrow></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><msub><mi>a</mi><mrow><mi>μ</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mn>2</mn></mrow></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo lspace=\"0.1667em\" rspace=\"0.1667em\">,</mo><msub><mi>a</mi><mrow><mi>μ</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>ν</mi></mrow></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">.</mo></mtd></mtr><mtr><mtd/><mtd><mi/><mo lspace=\"0.1667em\" rspace=\"0em\">…</mo><mo lspace=\"0.1667em\" rspace=\"0em\">.</mo></mtd></mtr></mtable></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p11",
+        1
+      ],
+      "default": "eigh sub mu comma, nu end sub",
+      "adapted": "eigh sub mu comma, nu end sub",
+      "nemeth": "⠁⠰⠨⠍⠪⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>a</mi><mrow><mi>μ</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>ν</mi></mrow></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p11",
+        2
+      ],
+      "default": "m",
+      "adapted": "m",
+      "nemeth": "⠰⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>m</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p11",
+        3
+      ],
+      "default": "w",
+      "adapted": "w",
+      "nemeth": "⠰⠺",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>w</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p11",
+        4
+      ],
+      "default": "b sub 1",
+      "adapted": "b sub 1",
+      "nemeth": "⠃⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>b</mi><mn>1</mn></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p11",
+        5
+      ],
+      "default": "b sub 2",
+      "adapted": "b sub 2",
+      "nemeth": "⠃⠆",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>b</mi><mn>2</mn></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p11",
+        6
+      ],
+      "default": "b sub nu",
+      "adapted": "b sub nu",
+      "nemeth": "⠃⠰⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>b</mi><mi>ν</mi></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p11",
+        7
+      ],
+      "default": "b sub nu",
+      "adapted": "b sub nu",
+      "nemeth": "⠃⠰⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>b</mi><mi>ν</mi></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p11",
+        8
+      ],
+      "default": "m",
+      "adapted": "m",
+      "nemeth": "⠰⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>m</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p11",
+        9
+      ],
+      "default": "w",
+      "adapted": "w",
+      "nemeth": "⠰⠺",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>w</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p11",
+        10
+      ],
+      "default": "eigh sub nu comma, nu end sub",
+      "adapted": "eigh sub nu comma, nu end sub",
+      "nemeth": "⠁⠰⠨⠝⠪⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>a</mi><mrow><mi>ν</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>ν</mi></mrow></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p12",
+        0
+      ],
+      "default": "eigh sub nu comma, nu end sub; is equal to m",
+      "adapted": "eigh sub nu comma, nu end sub; is equal to m",
+      "nemeth": "⠁⠰⠨⠝⠪⠨⠝⠀⠨⠅⠀⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>a</mi><mrow><mi>ν</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>ν</mi></mrow></msub><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mi>m</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p12",
+        1
+      ],
+      "default": "b sub nu, is equal to w",
+      "adapted": "b sub nu, is equal to w",
+      "nemeth": "⠃⠰⠨⠝⠀⠨⠅⠀⠺",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>b</mi><mi>ν</mi></msub><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mi>w</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p12",
+        2
+      ],
+      "default": "eigh sub nu comma, nu end sub; is equal to w",
+      "adapted": "eigh sub nu comma, nu end sub; is equal to w",
+      "nemeth": "⠁⠰⠨⠝⠪⠨⠝⠀⠨⠅⠀⠺",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>a</mi><mrow><mi>ν</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>ν</mi></mrow></msub><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mi>w</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p12",
+        3
+      ],
+      "default": "b sub nu, is equal to m",
+      "adapted": "b sub nu, is equal to m",
+      "nemeth": "⠃⠰⠨⠝⠀⠨⠅⠀⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>b</mi><mi>ν</mi></msub><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mi>m</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p13",
+        0
+      ],
+      "default": "cap e sub 0; is equal to; open paren; b sub 1, comma, b sub 2, comma, b sub 3, comma, dot dot dot; close paren",
+      "adapted": "cap e sub 0; is equal to; open paren; b sub 1, comma, b sub 2, comma, b sub 3, comma, dot dot dot; close paren",
+      "nemeth": "⠠⠑⠴⠀⠨⠅⠀⠷⠃⠂⠠⠀⠃⠆⠠⠀⠃⠒⠠⠀⠄⠄⠄⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>E</mi><mn>0</mn></msub><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><msub><mi>b</mi><mn>1</mn></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><msub><mi>b</mi><mn>2</mn></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><msub><mi>b</mi><mn>3</mn></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p13",
+        1
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p13",
+        2
+      ],
+      "default": "cap e sub 0; is equal to  cap e sub mu",
+      "adapted": "cap e sub 0; is equal to  cap e sub mu",
+      "nemeth": "⠠⠑⠴⠀⠨⠅⠀⠠⠑⠰⠨⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>E</mi><mn>0</mn></msub><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><msub><mi>E</mi><mi>μ</mi></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p13",
+        3
+      ],
+      "default": "mu",
+      "adapted": "mu",
+      "nemeth": "⠨⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>μ</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p13",
+        4
+      ],
+      "default": "mu",
+      "adapted": "mu",
+      "nemeth": "⠨⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>μ</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p13",
+        5
+      ],
+      "default": "nu",
+      "adapted": "nu",
+      "nemeth": "⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>ν</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p13",
+        6
+      ],
+      "default": "b sub nu, is equal to, eigh sub mu comma, nu end sub",
+      "adapted": "b sub nu, is equal to, eigh sub mu comma, nu end sub",
+      "nemeth": "⠃⠰⠨⠝⠀⠨⠅⠀⠁⠰⠨⠍⠪⠨⠝⠠",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>b</mi><mi>ν</mi></msub><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><msub><mi>a</mi><mrow><mi>μ</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>ν</mi></mrow></msub><mo lspace=\"0em\" rspace=\"0em\">,</mo></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p13",
+        7
+      ],
+      "default": "b sub mu, is equal to, eigh sub mu comma, mu end sub",
+      "adapted": "b sub mu, is equal to, eigh sub mu comma, mu end sub",
+      "nemeth": "⠃⠰⠨⠍⠀⠨⠅⠀⠁⠰⠨⠍⠪⠨⠍⠠",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>b</mi><mi>μ</mi></msub><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><msub><mi>a</mi><mrow><mi>μ</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>μ</mi></mrow></msub><mo lspace=\"0em\" rspace=\"0em\">,</mo></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p13",
+        8
+      ],
+      "default": "b sub nu",
+      "adapted": "b sub nu",
+      "nemeth": "⠃⠰⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>b</mi><mi>ν</mi></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p13",
+        9
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p13",
+        10
+      ],
+      "default": "cap e sub 1",
+      "adapted": "cap e sub 1",
+      "nemeth": "⠠⠑⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>E</mi><mn>1</mn></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p13",
+        11
+      ],
+      "default": "cap e sub 2",
+      "adapted": "cap e sub 2",
+      "nemeth": "⠠⠑⠆",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>E</mi><mn>2</mn></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p13",
+        12
+      ],
+      "default": "cap e sub nu",
+      "adapted": "cap e sub nu",
+      "nemeth": "⠠⠑⠰⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>E</mi><mi>ν</mi></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p13",
+        13
+      ],
+      "default": "cap e sub 0",
+      "adapted": "cap e sub 0",
+      "nemeth": "⠠⠑⠴",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>E</mi><mn>0</mn></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p13",
+        14
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p13",
+        15
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p14",
+        0
+      ],
+      "default": "cap l",
+      "adapted": "cap l",
+      "nemeth": "⠰⠠⠇",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>L</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p14",
+        1
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p14",
+        2
+      ],
+      "default": "cap l",
+      "adapted": "cap l",
+      "nemeth": "⠰⠠⠇",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>L</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p15",
+        0
+      ],
+      "default": "cap l",
+      "adapted": "cap l",
+      "nemeth": "⠰⠠⠇",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>L</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p15",
+        1
+      ],
+      "default": "z",
+      "adapted": "z",
+      "nemeth": "⠰⠵",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>z</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p15",
+        2
+      ],
+      "default": "greater than over equal to 0",
+      "adapted": "greater than over equal to 0",
+      "nemeth": "⠨⠂⠨⠅⠀⠼⠴",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo lspace=\"0em\" rspace=\"0.2778em\">≧</mo><mn>0</mn></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p15",
+        3
+      ],
+      "default": "less than over equal to 1",
+      "adapted": "less than over equal to 1",
+      "nemeth": "⠐⠅⠨⠅⠀⠼⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo lspace=\"0em\" rspace=\"0.2778em\">≦</mo><mn>1</mn></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p16",
+        0
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p16",
+        1
+      ],
+      "default": "f of x",
+      "adapted": "f of x",
+      "nemeth": "⠋⠷⠭⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p16",
+        2
+      ],
+      "default": "0",
+      "adapted": "0",
+      "nemeth": "⠼⠴",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0</mn></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p16",
+        3
+      ],
+      "default": "1",
+      "adapted": "1",
+      "nemeth": "⠼⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1</mn></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p16",
+        4
+      ],
+      "default": "x",
+      "adapted": "x",
+      "nemeth": "⠰⠭",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p16",
+        5
+      ],
+      "default": "greater than over equal to 0",
+      "adapted": "greater than over equal to 0",
+      "nemeth": "⠨⠂⠨⠅⠀⠼⠴",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo lspace=\"0em\" rspace=\"0.2778em\">≧</mo><mn>0</mn></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p16",
+        6
+      ],
+      "default": "less than over equal to 1",
+      "adapted": "less than over equal to 1",
+      "nemeth": "⠐⠅⠨⠅⠀⠼⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo lspace=\"0em\" rspace=\"0.2778em\">≦</mo><mn>1</mn></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p17",
+        0
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p17",
+        1
+      ],
+      "default": "cap l",
+      "adapted": "cap l",
+      "nemeth": "⠰⠠⠇",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>L</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p17",
+        2
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p17",
+        3
+      ],
+      "default": "cap l",
+      "adapted": "cap l",
+      "nemeth": "⠰⠠⠇",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>L</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p17",
+        4
+      ],
+      "default": "x",
+      "adapted": "x",
+      "nemeth": "⠰⠭",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p17",
+        5
+      ],
+      "default": "1",
+      "adapted": "1",
+      "nemeth": "⠼⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1</mn></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p17",
+        6
+      ],
+      "default": "x sub 0",
+      "adapted": "x sub 0",
+      "nemeth": "⠭⠴",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>x</mi><mn>0</mn></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p17",
+        7
+      ],
+      "default": "x",
+      "adapted": "x",
+      "nemeth": "⠰⠭",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p17",
+        8
+      ],
+      "default": "0",
+      "adapted": "0",
+      "nemeth": "⠼⠴",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0</mn></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p17",
+        9
+      ],
+      "default": "x",
+      "adapted": "x",
+      "nemeth": "⠰⠭",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        0
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        1
+      ],
+      "default": "cap l",
+      "adapted": "cap l",
+      "nemeth": "⠰⠠⠇",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>L</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        2
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        3
+      ],
+      "default": "z",
+      "adapted": "z",
+      "nemeth": "⠰⠵",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>z</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        4
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        5
+      ],
+      "default": "x",
+      "adapted": "x",
+      "nemeth": "⠰⠭",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        6
+      ],
+      "default": "z",
+      "adapted": "z",
+      "nemeth": "⠰⠵",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>z</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        7
+      ],
+      "default": "phi of, open paren x comma, z, close paren",
+      "adapted": "phi of, open paren x comma, z, close paren",
+      "nemeth": "⠨⠈⠋⠷⠭⠠⠀⠵⠾⠠",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>z</mi><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">,</mo></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        8
+      ],
+      "default": "z",
+      "adapted": "z",
+      "nemeth": "⠰⠵",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>z</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        9
+      ],
+      "default": "f of x is equal to; phi of, open paren x comma, z, close paren",
+      "adapted": "f of x is equal to; phi of, open paren x comma, z, close paren",
+      "nemeth": "⠋⠷⠭⠾⠀⠨⠅⠀⠨⠈⠋⠷⠭⠠⠀⠵⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>z</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        10
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        11
+      ],
+      "default": "f of x",
+      "adapted": "f of x",
+      "nemeth": "⠋⠷⠭⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        12
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        13
+      ],
+      "default": "phi of, open paren x comma, z, close paren",
+      "adapted": "phi of, open paren x comma, z, close paren",
+      "nemeth": "⠨⠈⠋⠷⠭⠠⠀⠵⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>z</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        14
+      ],
+      "default": "z",
+      "adapted": "z",
+      "nemeth": "⠰⠵",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>z</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        15
+      ],
+      "default": "g of x",
+      "adapted": "g of x",
+      "nemeth": "⠛⠷⠭⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>g</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        16
+      ],
+      "default": "x",
+      "adapted": "x",
+      "nemeth": "⠰⠭",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        17
+      ],
+      "default": "0",
+      "adapted": "0",
+      "nemeth": "⠼⠴",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0</mn></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        18
+      ],
+      "default": "1",
+      "adapted": "1",
+      "nemeth": "⠼⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1</mn></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        19
+      ],
+      "default": "phi of, open paren x comma, x, close paren",
+      "adapted": "phi of, open paren x comma, x, close paren",
+      "nemeth": "⠨⠈⠋⠷⠭⠠⠀⠭⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>x</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        20
+      ],
+      "default": "x",
+      "adapted": "x",
+      "nemeth": "⠰⠭",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        21
+      ],
+      "default": "g of x",
+      "adapted": "g of x",
+      "nemeth": "⠛⠷⠭⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>g</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        22
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        23
+      ],
+      "default": "phi of, open paren x comma, z, close paren",
+      "adapted": "phi of, open paren x comma, z, close paren",
+      "nemeth": "⠨⠈⠋⠷⠭⠠⠀⠵⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>z</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        24
+      ],
+      "default": "z is equal to z sub 0",
+      "adapted": "z is equal to z sub 0",
+      "nemeth": "⠵⠀⠨⠅⠀⠵⠴",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>z</mi><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><msub><mi>z</mi><mn>0</mn></msub></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        25
+      ],
+      "default": "phi of; open paren, z sub 0, comma, z sub 0; close paren",
+      "adapted": "phi of; open paren, z sub 0, comma, z sub 0; close paren",
+      "nemeth": "⠨⠈⠋⠷⠵⠴⠠⠀⠵⠴⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>φ</mi><mo stretchy=\"false\">(</mo><msub><mi>z</mi><mn>0</mn></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><msub><mi>z</mi><mn>0</mn></msub><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p18",
+        26
+      ],
+      "default": "g of, open paren z sub 0, close paren",
+      "adapted": "g of, open paren z sub 0, close paren",
+      "nemeth": "⠛⠷⠵⠴⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>g</mi><mo stretchy=\"false\">(</mo><msub><mi>z</mi><mn>0</mn></msub><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p19",
+        0
+      ],
+      "default": "cap m",
+      "adapted": "cap m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p19",
+        1
+      ],
+      "default": "cap l",
+      "adapted": "cap l",
+      "nemeth": "⠰⠠⠇",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>L</mi></math>"
+    },
+    {
+      "key": [
+        "en",
+        "en-J01-p19",
+        2
+      ],
+      "default": "cap l",
+      "adapted": "cap l",
+      "nemeth": "⠰⠠⠇",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>L</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p5",
+        0
+      ],
+      "default": "1",
+      "adapted": "1",
+      "nemeth": "⠼⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1</mn></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p5",
+        1
+      ],
+      "default": "2",
+      "adapted": "2",
+      "nemeth": "⠼⠆",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>2</mn></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p5",
+        2
+      ],
+      "default": "3",
+      "adapted": "3",
+      "nemeth": "⠼⠒",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>3</mn></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p5",
+        3
+      ],
+      "default": "nü",
+      "adapted": "nü",
+      "nemeth": "⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>ν</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p5",
+        4
+      ],
+      "default": "1",
+      "adapted": "1",
+      "nemeth": "⠼⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1</mn></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p5",
+        5
+      ],
+      "default": "2",
+      "adapted": "2",
+      "nemeth": "⠼⠆",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>2</mn></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p5",
+        6
+      ],
+      "default": "3",
+      "adapted": "3",
+      "nemeth": "⠼⠒",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>3</mn></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p5",
+        7
+      ],
+      "default": "nü",
+      "adapted": "nü",
+      "nemeth": "⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>ν</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p5",
+        8
+      ],
+      "default": "klammer auf, alpha punkt punkt punkt beta; klammer zu",
+      "adapted": "klammer auf, alpha punkt punkt punkt beta; klammer zu",
+      "nemeth": "⠷⠨⠁⠀⠄⠄⠄⠀⠨⠃⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo stretchy=\"false\">(</mo><mi>α</mi><mo lspace=\"0.1667em\" rspace=\"0.1667em\">…</mo><mi>β</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p5",
+        9
+      ],
+      "default": "omega sub 1, komma omega sub 2, komma punkt punkt punkt komma omega sub nü; komma punkt punkt punkt",
+      "adapted": "omega sub 1, komma omega sub 2, komma punkt punkt punkt komma omega sub nü; komma punkt punkt punkt",
+      "nemeth": "⠨⠺⠂⠠⠀⠨⠺⠆⠠⠀⠄⠄⠄⠠⠀⠨⠺⠰⠨⠝⠠⠀⠄⠄⠄",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>ω</mi><mn>1</mn></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><msub><mi>ω</mi><mn>2</mn></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo lspace=\"0.1667em\" rspace=\"0.1667em\">,</mo><msub><mi>ω</mi><mi>ν</mi></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p7",
+        0
+      ],
+      "default": "m",
+      "adapted": "m",
+      "nemeth": "⠰⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>m</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p7",
+        1
+      ],
+      "default": "w",
+      "adapted": "w",
+      "nemeth": "⠰⠺",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>w</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p7",
+        2
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p7",
+        3
+      ],
+      "default": "groß e ist gleich; klammer auf; x sub 1, komma x sub 2, komma punkt punkt punkt komma x sub nü, komma punkt punkt punkt; klammer zu",
+      "adapted": "groß e ist gleich; klammer auf; x sub 1, komma x sub 2, komma punkt punkt punkt komma x sub nü, komma punkt punkt punkt; klammer zu",
+      "nemeth": "⠠⠑⠀⠨⠅⠀⠷⠭⠂⠠⠀⠭⠆⠠⠀⠄⠄⠄⠠⠀⠭⠰⠨⠝⠠⠀⠄⠄⠄⠾⠠",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>E</mi><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mn>1</mn></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><msub><mi>x</mi><mn>2</mn></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo lspace=\"0.1667em\" rspace=\"0.1667em\">,</mo><msub><mi>x</mi><mi>ν</mi></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">,</mo></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p7",
+        4
+      ],
+      "default": "x sub 1",
+      "adapted": "x sub 1",
+      "nemeth": "⠭⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>x</mi><mn>1</mn></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p7",
+        5
+      ],
+      "default": "x sub 2",
+      "adapted": "x sub 2",
+      "nemeth": "⠭⠆",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>x</mi><mn>2</mn></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p7",
+        6
+      ],
+      "default": "x sub nü",
+      "adapted": "x sub nü",
+      "nemeth": "⠭⠰⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>x</mi><mi>ν</mi></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p7",
+        7
+      ],
+      "default": "m",
+      "adapted": "m",
+      "nemeth": "⠰⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>m</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p7",
+        8
+      ],
+      "default": "w",
+      "adapted": "w",
+      "nemeth": "⠰⠺",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>w</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p7",
+        9
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p7",
+        10
+      ],
+      "default": "groß e",
+      "adapted": "groß e",
+      "nemeth": "⠰⠠⠑",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>E</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p8",
+        0
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p8",
+        1
+      ],
+      "default": "3 zeilen; zeile 1;  groß e hoch  groß i; ist gleich; klammer auf; m komma m komma m komma m komma punkt punkt punkt; klammer zu; komma; zeile 2;  groß e hoch II; ist gleich; klammer auf; w komma w komma w komma w komma punkt punkt punkt; klammer zu; komma; zeile 3;  groß e hoch III; ist gleich; klammer auf; m komma w komma m komma w komma punkt punkt punkt; klammer zu; punkt",
+      "adapted": "3 zeilen; zeile 1;  groß e mit Kennzahl 1; ist gleich; klammer auf; m komma m komma m komma m komma punkt punkt punkt; klammer zu; komma; zeile 2;  groß e mit Kennzahl 2; ist gleich; klammer auf; w komma w komma w komma w komma punkt punkt punkt; klammer zu; komma; zeile 3;  groß e mit Kennzahl 3; ist gleich; klammer auf; m komma w komma m komma w komma punkt punkt punkt; klammer zu; punkt",
+      "nemeth": "⠠⠑⠘⠠⠊⠀⠨⠅⠀⠷⠍⠠⠀⠍⠠⠀⠍⠠⠀⠍⠠⠀⠄⠄⠄⠾⠠⠀⣍⠠⠑⠘⠠⠠⠊⠊⠀⠨⠅⠀⠷⠺⠠⠀⠺⠠⠀⠺⠠⠀⠺⠠⠀⠄⠄⠄⠾⠠⠀⣍⠠⠑⠘⠠⠠⠊⠊⠊⠀⠨⠅⠀⠷⠍⠠⠀⠺⠠⠀⠍⠠⠀⠺⠠⠀⠄⠄⠄⠾⠸⠲",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable displaystyle=\"true\"><mtr><mtd><msup><mi>E</mi><mrow><mtext>I</mtext></mrow></msup></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">,</mo></mtd></mtr><mtr><mtd><msup><mi>E</mi><mrow><mtext>II</mtext></mrow></msup></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">,</mo></mtd></mtr><mtr><mtd><msup><mi>E</mi><mrow><mtext>III</mtext></mrow></msup></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">.</mo></mtd></mtr></mtable></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p8",
+        2
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p8",
+        3
+      ],
+      "default": "1",
+      "adapted": "1",
+      "nemeth": "⠼⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1</mn></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p8",
+        4
+      ],
+      "default": "2",
+      "adapted": "2",
+      "nemeth": "⠼⠆",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>2</mn></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p8",
+        5
+      ],
+      "default": "nü",
+      "adapted": "nü",
+      "nemeth": "⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>ν</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p10",
+        0
+      ],
+      "default": "groß e sub 1",
+      "adapted": "groß e sub 1",
+      "nemeth": "⠠⠑⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>E</mi><mn>1</mn></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p10",
+        1
+      ],
+      "default": "groß e sub 2",
+      "adapted": "groß e sub 2",
+      "nemeth": "⠠⠑⠆",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>E</mi><mn>2</mn></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p10",
+        2
+      ],
+      "default": "groß e sub nü",
+      "adapted": "groß e sub nü",
+      "nemeth": "⠠⠑⠰⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>E</mi><mi>ν</mi></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p10",
+        3
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p10",
+        4
+      ],
+      "default": "groß e sub 0",
+      "adapted": "groß e sub 0",
+      "nemeth": "⠠⠑⠴",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>E</mi><mn>0</mn></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p10",
+        5
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p10",
+        6
+      ],
+      "default": "groß e sub nü",
+      "adapted": "groß e sub nü",
+      "nemeth": "⠠⠑⠰⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>E</mi><mi>ν</mi></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p11",
+        0
+      ],
+      "default": "5 zeilen; zeile 1;  groß e sub 1; ist gleich; klammer auf; a sub 1 komma 1 ende sub; komma, a sub 1 komma 2 ende sub; komma punkt punkt punkt komma, a sub 1 komma nü ende sub; komma punkt punkt punkt; klammer zu; komma; zeile 2;  groß e sub 2; ist gleich; klammer auf; a sub 2 komma 1 ende sub; komma, a sub 2 komma 2 ende sub; komma punkt punkt punkt komma, a sub 2 komma nü ende sub; komma punkt punkt punkt; klammer zu; komma; zeile 3; leer punkt punkt punkt; zeile 4;  groß e sub mü; ist gleich; klammer auf; a sub mü komma 1 ende sub; komma, a sub mü komma 2 ende sub; komma punkt punkt punkt komma, a sub mü komma nü ende sub; komma punkt punkt punkt; klammer zu; punkt; zeile 5; leer punkt punkt punkt",
+      "adapted": "5 zeilen; zeile 1;  groß e sub 1; ist gleich; klammer auf; a sub 1 komma 1 ende sub; komma, a sub 1 komma 2 ende sub; komma punkt punkt punkt komma, a sub 1 komma nü ende sub; komma punkt punkt punkt; klammer zu; komma; zeile 2;  groß e sub 2; ist gleich; klammer auf; a sub 2 komma 1 ende sub; komma, a sub 2 komma 2 ende sub; komma punkt punkt punkt komma, a sub 2 komma nü ende sub; komma punkt punkt punkt; klammer zu; komma; zeile 3; leer punkt punkt punkt; zeile 4;  groß e sub mü; ist gleich; klammer auf; a sub mü komma 1 ende sub; komma, a sub mü komma 2 ende sub; komma punkt punkt punkt komma, a sub mü komma nü ende sub; komma punkt punkt punkt; klammer zu; punkt; zeile 5; leer punkt punkt punkt",
+      "nemeth": "⠠⠑⠂⠀⠨⠅⠀⠷⠁⠰⠂⠪⠂⠠⠀⠁⠰⠂⠪⠆⠠⠀⠄⠄⠄⠠⠀⠁⠰⠂⠪⠨⠝⠠⠀⠄⠄⠄⠾⠠⠀⣍⠠⠑⠆⠀⠨⠅⠀⠷⠁⠰⠆⠪⠂⠠⠀⠁⠰⠆⠪⠆⠠⠀⠄⠄⠄⠠⠀⠁⠰⠆⠪⠨⠝⠠⠀⠄⠄⠄⠾⠠⠀⣍⠀⠿⠀⠄⠄⠄⠀⣍⠠⠑⠰⠨⠍⠀⠨⠅⠀⠷⠁⠰⠨⠍⠪⠂⠠⠀⠁⠰⠨⠍⠪⠆⠠⠀⠄⠄⠄⠠⠀⠁⠰⠨⠍⠪⠨⠝⠠⠀⠄⠄⠄⠾⠸⠲⠀⣍⠀⠿⠀⠄⠄⠄",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable displaystyle=\"true\"><mtr><mtd><msub><mi>E</mi><mn>1</mn></msub></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><msub><mi>a</mi><mrow><mn>1</mn><mo lspace=\"0em\" rspace=\"0em\">,</mo><mn>1</mn></mrow></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><msub><mi>a</mi><mrow><mn>1</mn><mo lspace=\"0em\" rspace=\"0em\">,</mo><mn>2</mn></mrow></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo lspace=\"0.1667em\" rspace=\"0.1667em\">,</mo><msub><mi>a</mi><mrow><mn>1</mn><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>ν</mi></mrow></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">,</mo></mtd></mtr><mtr><mtd><msub><mi>E</mi><mn>2</mn></msub></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><msub><mi>a</mi><mrow><mn>2</mn><mo lspace=\"0em\" rspace=\"0em\">,</mo><mn>1</mn></mrow></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><msub><mi>a</mi><mrow><mn>2</mn><mo lspace=\"0em\" rspace=\"0em\">,</mo><mn>2</mn></mrow></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo lspace=\"0.1667em\" rspace=\"0.1667em\">,</mo><msub><mi>a</mi><mrow><mn>2</mn><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>ν</mi></mrow></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">,</mo></mtd></mtr><mtr><mtd/><mtd><mi/><mo lspace=\"0.1667em\" rspace=\"0em\">…</mo></mtd></mtr><mtr><mtd><msub><mi>E</mi><mi>μ</mi></msub></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><msub><mi>a</mi><mrow><mi>μ</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mn>1</mn></mrow></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><msub><mi>a</mi><mrow><mi>μ</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mn>2</mn></mrow></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo lspace=\"0.1667em\" rspace=\"0.1667em\">,</mo><msub><mi>a</mi><mrow><mi>μ</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>ν</mi></mrow></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">.</mo></mtd></mtr><mtr><mtd/><mtd><mi/><mo lspace=\"0.1667em\" rspace=\"0em\">…</mo></mtd></mtr></mtable></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p11",
+        1
+      ],
+      "default": "a sub mü komma nü ende sub",
+      "adapted": "a sub mü komma nü ende sub",
+      "nemeth": "⠁⠰⠨⠍⠪⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>a</mi><mrow><mi>μ</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>ν</mi></mrow></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p11",
+        2
+      ],
+      "default": "m",
+      "adapted": "m",
+      "nemeth": "⠰⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>m</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p11",
+        3
+      ],
+      "default": "w",
+      "adapted": "w",
+      "nemeth": "⠰⠺",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>w</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p11",
+        4
+      ],
+      "default": "b sub 1",
+      "adapted": "b sub 1",
+      "nemeth": "⠃⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>b</mi><mn>1</mn></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p11",
+        5
+      ],
+      "default": "b sub 2",
+      "adapted": "b sub 2",
+      "nemeth": "⠃⠆",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>b</mi><mn>2</mn></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p11",
+        6
+      ],
+      "default": "b sub nü",
+      "adapted": "b sub nü",
+      "nemeth": "⠃⠰⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>b</mi><mi>ν</mi></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p11",
+        7
+      ],
+      "default": "b sub nü",
+      "adapted": "b sub nü",
+      "nemeth": "⠃⠰⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>b</mi><mi>ν</mi></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p11",
+        8
+      ],
+      "default": "m",
+      "adapted": "m",
+      "nemeth": "⠰⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>m</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p11",
+        9
+      ],
+      "default": "w",
+      "adapted": "w",
+      "nemeth": "⠰⠺",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>w</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p11",
+        10
+      ],
+      "default": "a sub nü komma nü ende sub",
+      "adapted": "a sub nü komma nü ende sub",
+      "nemeth": "⠁⠰⠨⠝⠪⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>a</mi><mrow><mi>ν</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>ν</mi></mrow></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p12",
+        0
+      ],
+      "default": "a sub nü komma nü ende sub; ist gleich m",
+      "adapted": "a sub nü komma nü ende sub; ist gleich m",
+      "nemeth": "⠁⠰⠨⠝⠪⠨⠝⠀⠨⠅⠀⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>a</mi><mrow><mi>ν</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>ν</mi></mrow></msub><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mi>m</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p12",
+        1
+      ],
+      "default": "b sub nü; ist gleich w",
+      "adapted": "b sub nü; ist gleich w",
+      "nemeth": "⠃⠰⠨⠝⠀⠨⠅⠀⠺",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>b</mi><mi>ν</mi></msub><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mi>w</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p12",
+        2
+      ],
+      "default": "a sub nü komma nü ende sub; ist gleich w",
+      "adapted": "a sub nü komma nü ende sub; ist gleich w",
+      "nemeth": "⠁⠰⠨⠝⠪⠨⠝⠀⠨⠅⠀⠺",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>a</mi><mrow><mi>ν</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>ν</mi></mrow></msub><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mi>w</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p12",
+        3
+      ],
+      "default": "b sub nü; ist gleich m",
+      "adapted": "b sub nü; ist gleich m",
+      "nemeth": "⠃⠰⠨⠝⠀⠨⠅⠀⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>b</mi><mi>ν</mi></msub><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mi>m</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p13",
+        0
+      ],
+      "default": "groß e sub 0; ist gleich; klammer auf; b sub 1, komma b sub 2, komma b sub 3, komma punkt punkt punkt; klammer zu",
+      "adapted": "groß e sub 0; ist gleich; klammer auf; b sub 1, komma b sub 2, komma b sub 3, komma punkt punkt punkt; klammer zu",
+      "nemeth": "⠠⠑⠴⠀⠨⠅⠀⠷⠃⠂⠠⠀⠃⠆⠠⠀⠃⠒⠠⠀⠄⠄⠄⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>E</mi><mn>0</mn></msub><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><msub><mi>b</mi><mn>1</mn></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><msub><mi>b</mi><mn>2</mn></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><msub><mi>b</mi><mn>3</mn></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p13",
+        1
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p13",
+        2
+      ],
+      "default": "groß e sub 0; ist gleich,  groß e sub mü",
+      "adapted": "groß e sub 0; ist gleich,  groß e sub mü",
+      "nemeth": "⠠⠑⠴⠀⠨⠅⠀⠠⠑⠰⠨⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>E</mi><mn>0</mn></msub><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><msub><mi>E</mi><mi>μ</mi></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p13",
+        3
+      ],
+      "default": "mü",
+      "adapted": "mü",
+      "nemeth": "⠨⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>μ</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p13",
+        4
+      ],
+      "default": "mü",
+      "adapted": "mü",
+      "nemeth": "⠨⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>μ</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p13",
+        5
+      ],
+      "default": "nü",
+      "adapted": "nü",
+      "nemeth": "⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>ν</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p13",
+        6
+      ],
+      "default": "b sub nü; ist gleich, a sub mü komma nü ende sub",
+      "adapted": "b sub nü; ist gleich, a sub mü komma nü ende sub",
+      "nemeth": "⠃⠰⠨⠝⠀⠨⠅⠀⠁⠰⠨⠍⠪⠨⠝⠠",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>b</mi><mi>ν</mi></msub><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><msub><mi>a</mi><mrow><mi>μ</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>ν</mi></mrow></msub><mo lspace=\"0em\" rspace=\"0em\">,</mo></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p13",
+        7
+      ],
+      "default": "b sub mü; ist gleich, a sub mü komma mü ende sub",
+      "adapted": "b sub mü; ist gleich, a sub mü komma mü ende sub",
+      "nemeth": "⠃⠰⠨⠍⠀⠨⠅⠀⠁⠰⠨⠍⠪⠨⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>b</mi><mi>μ</mi></msub><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><msub><mi>a</mi><mrow><mi>μ</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>μ</mi></mrow></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p13",
+        8
+      ],
+      "default": "b sub nü",
+      "adapted": "b sub nü",
+      "nemeth": "⠃⠰⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>b</mi><mi>ν</mi></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p13",
+        9
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p13",
+        10
+      ],
+      "default": "groß e sub 1",
+      "adapted": "groß e sub 1",
+      "nemeth": "⠠⠑⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>E</mi><mn>1</mn></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p13",
+        11
+      ],
+      "default": "groß e sub 2",
+      "adapted": "groß e sub 2",
+      "nemeth": "⠠⠑⠆",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>E</mi><mn>2</mn></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p13",
+        12
+      ],
+      "default": "groß e sub nü",
+      "adapted": "groß e sub nü",
+      "nemeth": "⠠⠑⠰⠨⠝",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>E</mi><mi>ν</mi></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p13",
+        13
+      ],
+      "default": "groß e sub 0",
+      "adapted": "groß e sub 0",
+      "nemeth": "⠠⠑⠴",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>E</mi><mn>0</mn></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p13",
+        14
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p13",
+        15
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p14",
+        0
+      ],
+      "default": "groß l",
+      "adapted": "groß l",
+      "nemeth": "⠰⠠⠇",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>L</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p14",
+        1
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p14",
+        2
+      ],
+      "default": "groß l",
+      "adapted": "groß l",
+      "nemeth": "⠰⠠⠇",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>L</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p15",
+        0
+      ],
+      "default": "groß l",
+      "adapted": "groß l",
+      "nemeth": "⠰⠠⠇",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>L</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p15",
+        1
+      ],
+      "default": "z",
+      "adapted": "z",
+      "nemeth": "⠰⠵",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>z</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p15",
+        2
+      ],
+      "default": "größer als über gleich 0",
+      "adapted": "größer als über gleich 0",
+      "nemeth": "⠨⠂⠨⠅⠀⠼⠴",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo lspace=\"0em\" rspace=\"0.2778em\">≧</mo><mn>0</mn></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p15",
+        3
+      ],
+      "default": "kleiner als über gleich 1",
+      "adapted": "kleiner als über gleich 1",
+      "nemeth": "⠐⠅⠨⠅⠀⠼⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo lspace=\"0em\" rspace=\"0.2778em\">≦</mo><mn>1</mn></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p16",
+        0
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p16",
+        1
+      ],
+      "default": "f von x",
+      "adapted": "f von x",
+      "nemeth": "⠋⠷⠭⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p16",
+        2
+      ],
+      "default": "0",
+      "adapted": "0",
+      "nemeth": "⠼⠴",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0</mn></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p16",
+        3
+      ],
+      "default": "1",
+      "adapted": "1",
+      "nemeth": "⠼⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1</mn></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p16",
+        4
+      ],
+      "default": "x",
+      "adapted": "x",
+      "nemeth": "⠰⠭",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p16",
+        5
+      ],
+      "default": "größer als über gleich 0",
+      "adapted": "größer als über gleich 0",
+      "nemeth": "⠨⠂⠨⠅⠀⠼⠴",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo lspace=\"0em\" rspace=\"0.2778em\">≧</mo><mn>0</mn></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p16",
+        6
+      ],
+      "default": "kleiner als über gleich 1",
+      "adapted": "kleiner als über gleich 1",
+      "nemeth": "⠐⠅⠨⠅⠀⠼⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo lspace=\"0em\" rspace=\"0.2778em\">≦</mo><mn>1</mn></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p17",
+        0
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p17",
+        1
+      ],
+      "default": "groß l",
+      "adapted": "groß l",
+      "nemeth": "⠰⠠⠇",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>L</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p17",
+        2
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p17",
+        3
+      ],
+      "default": "groß l",
+      "adapted": "groß l",
+      "nemeth": "⠰⠠⠇",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>L</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p17",
+        4
+      ],
+      "default": "x",
+      "adapted": "x",
+      "nemeth": "⠰⠭",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p17",
+        5
+      ],
+      "default": "x sub 0",
+      "adapted": "x sub 0",
+      "nemeth": "⠭⠴",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>x</mi><mn>0</mn></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p17",
+        6
+      ],
+      "default": "x",
+      "adapted": "x",
+      "nemeth": "⠰⠭",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p17",
+        7
+      ],
+      "default": "1",
+      "adapted": "1",
+      "nemeth": "⠼⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1</mn></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p17",
+        8
+      ],
+      "default": "x",
+      "adapted": "x",
+      "nemeth": "⠰⠭",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p17",
+        9
+      ],
+      "default": "0",
+      "adapted": "0",
+      "nemeth": "⠼⠴",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0</mn></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        0
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        1
+      ],
+      "default": "groß l",
+      "adapted": "groß l",
+      "nemeth": "⠰⠠⠇",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>L</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        2
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        3
+      ],
+      "default": "z",
+      "adapted": "z",
+      "nemeth": "⠰⠵",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>z</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        4
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        5
+      ],
+      "default": "x",
+      "adapted": "x",
+      "nemeth": "⠰⠭",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        6
+      ],
+      "default": "z",
+      "adapted": "z",
+      "nemeth": "⠰⠵",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>z</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        7
+      ],
+      "default": "phi von, klammer auf x komma z, klammer zu",
+      "adapted": "phi von, klammer auf x komma z, klammer zu",
+      "nemeth": "⠨⠈⠋⠷⠭⠠⠀⠵⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>z</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        8
+      ],
+      "default": "z",
+      "adapted": "z",
+      "nemeth": "⠰⠵",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>z</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        9
+      ],
+      "default": "f von x ist gleich; phi von, klammer auf x komma z, klammer zu",
+      "adapted": "f von x ist gleich; phi von, klammer auf x komma z, klammer zu",
+      "nemeth": "⠋⠷⠭⠾⠀⠨⠅⠀⠨⠈⠋⠷⠭⠠⠀⠵⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>z</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        10
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        11
+      ],
+      "default": "f von x",
+      "adapted": "f von x",
+      "nemeth": "⠋⠷⠭⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        12
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        13
+      ],
+      "default": "phi von, klammer auf x komma z, klammer zu",
+      "adapted": "phi von, klammer auf x komma z, klammer zu",
+      "nemeth": "⠨⠈⠋⠷⠭⠠⠀⠵⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>z</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        14
+      ],
+      "default": "z",
+      "adapted": "z",
+      "nemeth": "⠰⠵",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>z</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        15
+      ],
+      "default": "g von x",
+      "adapted": "g von x",
+      "nemeth": "⠛⠷⠭⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>g</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        16
+      ],
+      "default": "x",
+      "adapted": "x",
+      "nemeth": "⠰⠭",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        17
+      ],
+      "default": "0",
+      "adapted": "0",
+      "nemeth": "⠼⠴",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0</mn></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        18
+      ],
+      "default": "1",
+      "adapted": "1",
+      "nemeth": "⠼⠂",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1</mn></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        19
+      ],
+      "default": "x",
+      "adapted": "x",
+      "nemeth": "⠰⠭",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        20
+      ],
+      "default": "phi von, klammer auf x komma x, klammer zu",
+      "adapted": "phi von, klammer auf x komma x, klammer zu",
+      "nemeth": "⠨⠈⠋⠷⠭⠠⠀⠭⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>x</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        21
+      ],
+      "default": "g von x",
+      "adapted": "g von x",
+      "nemeth": "⠛⠷⠭⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>g</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        22
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        23
+      ],
+      "default": "g von x",
+      "adapted": "g von x",
+      "nemeth": "⠛⠷⠭⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>g</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        24
+      ],
+      "default": "z ist gleich z sub 0",
+      "adapted": "z ist gleich z sub 0",
+      "nemeth": "⠵⠀⠨⠅⠀⠵⠴",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>z</mi><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><msub><mi>z</mi><mn>0</mn></msub></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        25
+      ],
+      "default": "phi von, klammer auf x komma z, klammer zu",
+      "adapted": "phi von, klammer auf x komma z, klammer zu",
+      "nemeth": "⠨⠈⠋⠷⠭⠠⠀⠵⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>z</mi><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        26
+      ],
+      "default": "phi von; klammer auf, z sub 0, komma z sub 0; klammer zu",
+      "adapted": "phi von; klammer auf, z sub 0, komma z sub 0; klammer zu",
+      "nemeth": "⠨⠈⠋⠷⠵⠴⠠⠀⠵⠴⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>φ</mi><mo stretchy=\"false\">(</mo><msub><mi>z</mi><mn>0</mn></msub><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><msub><mi>z</mi><mn>0</mn></msub><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p18",
+        27
+      ],
+      "default": "g von, klammer auf z sub 0, klammer zu",
+      "adapted": "g von, klammer auf z sub 0, klammer zu",
+      "nemeth": "⠛⠷⠵⠴⠾",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>g</mi><mo stretchy=\"false\">(</mo><msub><mi>z</mi><mn>0</mn></msub><mo stretchy=\"false\">)</mo></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p19",
+        0
+      ],
+      "default": "groß m",
+      "adapted": "groß m",
+      "nemeth": "⠰⠠⠍",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p19",
+        1
+      ],
+      "default": "groß l",
+      "adapted": "groß l",
+      "nemeth": "⠰⠠⠇",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>L</mi></math>"
+    },
+    {
+      "key": [
+        "de",
+        "de-J01-p19",
+        2
+      ],
+      "default": "groß l",
+      "adapted": "groß l",
+      "nemeth": "⠰⠠⠇",
+      "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>L</mi></math>"
+    }
+  ],
+  "missing": [],
+  "differences": [],
+  "roles": [
+    {
+      "source": "cantor.C84.391",
+      "formula": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>f</mi><mrow><mo stretchy=\"false\">(</mo><mi>ν</mi><mo stretchy=\"false\">)</mo></mrow></msup></math>",
+      "comparison": "f raised to the open paren nu close paren power",
+      "decisions": [
+        [
+          "f",
+          "(ν)",
+          "index"
+        ]
+      ],
+      "output": "f with index nu",
+      "no_context": "f superscript nu",
+      "same_braille": true
+    },
+    {
+      "source": "cantor.C84.386",
+      "formula": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msup><mi>f</mi><mo lspace=\"0em\" rspace=\"0em\">′</mo></msup><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><msup><mi>f</mi><mo lspace=\"0em\" rspace=\"0em\">″</mo></msup><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo lspace=\"0.1667em\" rspace=\"0.1667em\">,</mo><msup><mi>f</mi><mrow><mo stretchy=\"false\">(</mo><mi>ν</mi><mo stretchy=\"false\">)</mo></mrow></msup><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo></math>",
+      "comparison": "f prime, comma, f double prime; comma, dot dot dot comma; f raised to the open paren nu close paren power; comma, dot dot dot",
+      "decisions": [
+        [
+          "f",
+          "′",
+          "prime"
+        ],
+        [
+          "f",
+          "″",
+          "prime"
+        ],
+        [
+          "f",
+          "(ν)",
+          "index"
+        ]
+      ],
+      "output": "f prime, comma, f double prime; comma, dot dot dot comma, f with index nu; comma, dot dot dot",
+      "no_context": "f prime, comma, f double prime; comma, dot dot dot comma, f superscript nu; comma, dot dot dot",
+      "same_braille": true
+    },
+    {
+      "source": "cantor.C84.387",
+      "formula": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msup><mi>x</mi><mo lspace=\"0em\" rspace=\"0em\">″</mo></msup><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><msup><mi>x</mi><mrow><mrow><mi>IV</mi></mrow></mrow></msup><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo lspace=\"0.1667em\" rspace=\"0.1667em\">,</mo><msup><mi>x</mi><mrow><mo stretchy=\"false\">(</mo><mn>2</mn><mi>ν</mi><mo stretchy=\"false\">)</mo></mrow></msup><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo lspace=\"0.1667em\" rspace=\"0em\">,</mo></math>",
+      "comparison": "x double prime; comma, x raised to the IV power, comma, dot dot dot comma; x raised to the open paren 2 nu close paren power; comma, dot dot dot comma",
+      "decisions": [
+        [
+          "x",
+          "″",
+          "prime"
+        ],
+        [
+          "x",
+          "IV",
+          "index"
+        ],
+        [
+          "x",
+          "(2ν)",
+          "index"
+        ]
+      ],
+      "output": "x double prime; comma, x with index 4; comma, dot dot dot comma; x with index, open paren 2 nu close paren; comma, dot dot dot comma",
+      "no_context": "x double prime; comma, x superscript IV; comma, dot dot dot comma; x superscript, open paren 2 nu close paren; comma, dot dot dot comma",
+      "same_braille": true
+    },
+    {
+      "source": "dedekind.E52.100",
+      "formula": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>b</mi><mo stretchy=\"false\">)</mo><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><msubsup><mo lspace=\"0em\" rspace=\"0.1667em\">∫</mo><mrow><mn>0</mn></mrow><mrow><mi mathvariant=\"normal\">∞</mi></mrow></msubsup><mfrac><mrow><mn>1</mn><mo lspace=\"0.2222em\" rspace=\"0.2222em\">−</mo><msup><mi>x</mi><mrow><mi>μ</mi></mrow></msup></mrow><mrow><mn>1</mn><mo lspace=\"0.2222em\" rspace=\"0.2222em\">−</mo><msup><mi>x</mi><mrow><mi>ν</mi></mrow></msup></mrow></mfrac><msup><mi>x</mi><mrow><mi>b</mi><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>1</mn></mrow></msup><mi>d</mi><mi>x</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo></math>",
+      "comparison": "phi of b is equal to; the integral from 0, to infinity of; the fraction with numerator; 1 minus x to the mu-th power; and denominator 1 minus x to the nu-th power; times, x raised to the b minus 1 power, d x",
+      "decisions": [
+        [
+          "x",
+          "μ",
+          "power"
+        ],
+        [
+          "x",
+          "ν",
+          "power"
+        ],
+        [
+          "x",
+          "b−1",
+          "power"
+        ],
+        [
+          "∫",
+          "0,∞",
+          "bounds"
+        ]
+      ],
+      "output": "phi of b is equal to; the integral from 0, to infinity of; the fraction with numerator; 1 minus x to the mu-th power; and denominator 1 minus x to the nu-th power; end fraction; times, x raised to the b minus 1 power, d x",
+      "no_context": "phi of b is equal to; the integral from 0, to infinity of; the fraction with numerator; 1 minus x superscript mu; and denominator 1 minus x superscript nu; end fraction; x superscript b minus 1; d x",
+      "same_braille": true
+    },
+    {
+      "source": "dedekind.E52.155",
+      "formula": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mfrac><mrow><mi>ν</mi><mo lspace=\"0em\" rspace=\"0em\">−</mo><mi>μ</mi></mrow><mn>2</mn></mfrac><mo lspace=\"0.2222em\" rspace=\"0.2222em\">+</mo><msup><mi>b</mi><mo lspace=\"0em\" rspace=\"0em\">′</mo></msup></math>",
+      "comparison": "b is equal to; the fraction with numerator; nu minus mu; and denominator 2; plus b prime",
+      "decisions": [
+        [
+          "b",
+          "′",
+          "prime"
+        ]
+      ],
+      "output": "b is equal to; the fraction with numerator; nu minus mu; and denominator 2; end fraction; plus b prime",
+      "no_context": "b is equal to; the fraction with numerator; nu minus mu; and denominator 2; end fraction; plus b prime",
+      "same_braille": true
+    },
+    {
+      "source": "dedekind.E52.162",
+      "formula": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>φ</mi><mo lspace=\"0em\" rspace=\"0em\">″</mo></msup><mo stretchy=\"false\">(</mo><mi>b</mi><mo stretchy=\"false\">)</mo></math>",
+      "comparison": "phi double prime, of b",
+      "decisions": [
+        [
+          "φ",
+          "″",
+          "derivative"
+        ]
+      ],
+      "output": "phi double prime, of b",
+      "no_context": "phi double prime, of b",
+      "same_braille": true
+    },
+    {
+      "source": "cantor.D67.2",
+      "formula": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>X</mi><mn>2</mn></msup><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo></math>",
+      "comparison": "cap x squared is equal to",
+      "decisions": [
+        [
+          "X",
+          "2",
+          "power"
+        ]
+      ],
+      "output": "cap x squared is equal to",
+      "no_context": "cap x superscript 2; is equal to",
+      "same_braille": true
+    },
+    {
+      "source": "cantor.J01.examples",
+      "formula": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable displaystyle=\"true\"><mtr><mtd><msup><mi>E</mi><mrow><mtext>I</mtext></mrow></msup></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">,</mo></mtd></mtr><mtr><mtd><msup><mi>E</mi><mrow><mtext>II</mtext></mrow></msup></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">,</mo></mtd></mtr><mtr><mtd><msup><mi>E</mi><mrow><mtext>III</mtext></mrow></msup></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">.</mo></mtd></mtr></mtable></math>",
+      "comparison": "3 lines; line 1;  cap e raised to the  cap i power; is equal to; open paren; m comma, m comma, m comma, m comma, dot dot dot; close paren; comma; line 2;  cap e raised to the II power; is equal to; open paren; w comma, w comma, w comma, w comma, dot dot dot; close paren; comma; line 3;  cap e raised to the III power; is equal to; open paren; m comma, w comma, m comma, w comma, dot dot dot; close paren; dot",
+      "decisions": [
+        [
+          "E",
+          "I",
+          "label"
+        ],
+        [
+          "E",
+          "II",
+          "label"
+        ],
+        [
+          "E",
+          "III",
+          "label"
+        ]
+      ],
+      "output": "3 lines; line 1;  cap e with label 1; is equal to; open paren; m comma, m comma, m comma, m comma, dot dot dot; close paren; comma; line 2;  cap e with label 2; is equal to; open paren; w comma, w comma, w comma, w comma, dot dot dot; close paren; comma; line 3;  cap e with label 3; is equal to; open paren; m comma, w comma, m comma, w comma, dot dot dot; close paren; dot",
+      "no_context": "3 lines; line 1;  cap e superscript  cap i; is equal to; open paren; m comma, m comma, m comma, m comma, dot dot dot; close paren; comma; line 2;  cap e superscript II; is equal to; open paren; w comma, w comma, w comma, w comma, dot dot dot; close paren; comma; line 3;  cap e superscript III; is equal to; open paren; m comma, w comma, m comma, w comma, dot dot dot; close paren; dot",
+      "same_braille": true
+    }
+  ],
+  "navigation": [
+    [
+      "en",
+      [
+        [
+          "ReadCurrent",
+          "b is equal to; the fraction with numerator; nu minus mu; and denominator 2; end fraction; plus b prime",
+          "b=ν-μ2+b′"
+        ],
+        [
+          "ZoomIn",
+          "b",
+          "b"
+        ],
+        [
+          "MoveNext",
+          "is equal to",
+          "="
+        ],
+        [
+          "MoveNext",
+          "the fraction with numerator; nu minus mu; and denominator 2; end fraction; plus b prime",
+          "ν-μ2+b′"
+        ],
+        [
+          "ZoomIn",
+          "the fraction with numerator; nu minus mu; and denominator 2; end fraction",
+          "ν-μ2"
+        ],
+        [
+          "ZoomIn",
+          "in numerator; nu minus mu",
+          "ν-μ"
+        ],
+        [
+          "MoveNext",
+          "in denominator; 2",
+          "2"
+        ],
+        [
+          "ZoomOut",
+          "out of denominator; the fraction with numerator; nu minus mu; and denominator 2; end fraction",
+          "ν-μ2"
+        ],
+        [
+          "MoveNext",
+          "plus",
+          "+"
+        ],
+        [
+          "MoveNext",
+          "b prime",
+          "b′"
+        ]
+      ]
+    ],
+    [
+      "de",
+      [
+        [
+          "ReadCurrent",
+          "b ist gleich; der bruch mit zähler; nü minus mü; und nenner 2; ende des bruchs; plus b strich",
+          "b=ν-μ2+b′"
+        ],
+        [
+          "ZoomIn",
+          "b",
+          "b"
+        ],
+        [
+          "MoveNext",
+          "ist gleich",
+          "="
+        ],
+        [
+          "MoveNext",
+          "der bruch mit zähler; nü minus mü; und nenner 2; ende des bruchs; plus b strich",
+          "ν-μ2+b′"
+        ],
+        [
+          "ZoomIn",
+          "der bruch mit zähler; nü minus mü; und nenner 2; ende des bruchs",
+          "ν-μ2"
+        ],
+        [
+          "ZoomIn",
+          "in zähler; nü minus mü",
+          "ν-μ"
+        ],
+        [
+          "MoveNext",
+          "in nenner; 2",
+          "2"
+        ],
+        [
+          "ZoomOut",
+          "aus nenner; der bruch mit zähler; nü minus mü; und nenner 2; ende des bruchs",
+          "ν-μ2"
+        ],
+        [
+          "MoveNext",
+          "plus",
+          "+"
+        ],
+        [
+          "MoveNext",
+          "b strich",
+          "b′"
+        ]
+      ]
+    ],
+    [
+      "fr",
+      [
+        [
+          "ReadCurrent",
+          "b est égal à; la fraction avec numérateur; nû moins mû; et dénominateur 2; fin de fraction; plus b prime",
+          "b=ν-μ2+b′"
+        ],
+        [
+          "ZoomIn",
+          "b",
+          "b"
+        ],
+        [
+          "MoveNext",
+          "est égal à",
+          "="
+        ],
+        [
+          "MoveNext",
+          "la fraction avec numérateur; nû moins mû; et dénominateur 2; fin de fraction; plus b prime",
+          "ν-μ2+b′"
+        ],
+        [
+          "ZoomIn",
+          "la fraction avec numérateur; nû moins mû; et dénominateur 2; fin de fraction",
+          "ν-μ2"
+        ],
+        [
+          "ZoomIn",
+          "dans numérateur; nû moins mû",
+          "ν-μ"
+        ],
+        [
+          "MoveNext",
+          "dans dénominateur; 2",
+          "2"
+        ],
+        [
+          "ZoomOut",
+          "hors de dénominateur; la fraction avec numérateur; nû moins mû; et dénominateur 2; fin de fraction",
+          "ν-μ2"
+        ],
+        [
+          "MoveNext",
+          "plus",
+          "+"
+        ],
+        [
+          "MoveNext",
+          "b prime",
+          "b′"
+        ]
+      ]
+    ],
+    [
+      "es",
+      [
+        [
+          "ReadCurrent",
+          "; b es igual a; la fracción con numerador; ny menos my; y denominador 2; fin de fracción; más b prima",
+          "b=ν-μ2+b′"
+        ],
+        [
+          "ZoomIn",
+          "b",
+          "b"
+        ],
+        [
+          "MoveNext",
+          "es igual a",
+          "="
+        ],
+        [
+          "MoveNext",
+          "la fracción con numerador; ny menos my; y denominador 2; fin de fracción; más b prima",
+          "ν-μ2+b′"
+        ],
+        [
+          "ZoomIn",
+          "la fracción con numerador; ny menos my; y denominador 2; fin de fracción",
+          "ν-μ2"
+        ],
+        [
+          "ZoomIn",
+          "ny menos my",
+          "ν-μ"
+        ],
+        [
+          "MoveNext",
+          "2",
+          "2"
+        ],
+        [
+          "ZoomOut",
+          "la fracción con numerador; ny menos my; y denominador 2; fin de fracción",
+          "ν-μ2"
+        ],
+        [
+          "MoveNext",
+          "más",
+          "+"
+        ],
+        [
+          "MoveNext",
+          "b prima",
+          "b′"
+        ]
+      ]
+    ]
+  ],
+  "stale_rejected": true
+}

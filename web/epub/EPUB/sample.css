@@ -1,0 +1,8 @@
+body{margin:1em 6%;font-family:serif;line-height:1.55}header{border-top:.25em solid #11746b;margin-bottom:1.4em;padding-top:.7em}
+p{margin:.85em 0;overflow-wrap:break-word}h1,h2,.kicker,.small,.lg,nav{font-family:sans-serif}h1{font-size:1.75em;line-height:1.14;margin:.35em 0}
+h2{font-size:1.2em;margin-top:1.5em}.by{font-size:1.35em}.kicker,.small{font-size:.9em}.lg,.pg{font-size:.8em}.lg{padding:.2em .5em}
+li{margin:.5em 0}ol{padding-left:1.5em}.onair{border-left:.21em solid #11746b;background-color:#f6edcc;color:#191919;padding-left:.5em}.eq,.fm{display:block}.eq{margin:.55em 0}
+.fm{overflow-x:auto;padding:.2em 0}math{font-family:EdMath,"STIX Two Math","Cambria Math",math}math[display="block"]{margin:0 auto}.nb{white-space:nowrap}a{color:#075b62}
+a:focus,.fm:focus{outline:2px solid currentColor}
+@font-face{font-family:EdMath;src:url("math.otf") format("opentype")}
+@media(prefers-color-scheme:dark){a{color:#87ded5}.onair{color:#fff;background:#2e4943}}

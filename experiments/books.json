@@ -1,0 +1,56 @@
+[
+  {
+    "file": "Dedekind_Papers_and_Reviews_1852-1912_English_to_listen_to.epub",
+    "title": "Richard Dedekind, Papers and Reviews, to listen to",
+    "sha256": "845e9dd9ccbb82731dda50b7571acc15957ef643f1fa002d087ecb2ea0a90131",
+    "math": 0
+  },
+  {
+    "file": "Cantor_Papers_1867-1899_English_to_listen_to.epub",
+    "title": "Georg Cantor, Papers 1867–1899, to listen to",
+    "sha256": "81c57d91c7ee485adae32113cc3c5abf786b83d98e0503faa2fdc93e44df7958",
+    "math": 0
+  },
+  {
+    "file": "Dedekind_Papers_and_Reviews_1852-1912_original_and_English.epub",
+    "title": "Richard Dedekind, Papers and Reviews 1852–1912. English translation and original text",
+    "sha256": "cad9e48af2ec8209e7218964ce8c04a14f72d5115aac1f3b70fcdb1b39a9ff0d",
+    "math": 11778
+  },
+  {
+    "file": "Kummer_Papers_on_the_Theory_of_Numbers_English_to_listen_to.epub",
+    "title": "Ernst Eduard Kummer, Papers on the Theory of Numbers, to listen to",
+    "sha256": "b09449c12fe8b4cd758c5c87167ecc07365d3a5163486b6716bea9bfa0a8ec64",
+    "math": 0
+  },
+  {
+    "file": "Cantor_Papers_1867-1899_original_and_English.epub",
+    "title": "Georg Cantor, Papers 1867–1899. English translation and original text",
+    "sha256": "a8fbb63473bd21d9bfe878483bbdecd52875edcfc75f29b5092e0b27dfa0ba5f",
+    "math": 28211
+  },
+  {
+    "file": "Kummer_Papers_on_the_Theory_of_Numbers_original_and_English.epub",
+    "title": "Ernst Eduard Kummer, Papers on the Theory of Numbers 1837–1874, with his letters to Kronecker. English translation and original text",
+    "sha256": "ce95d9b2d47058c58341da0b7cde06e830e1dd9b6ad3471627b0f482a3302600",
+    "math": 69360
+  },
+  {
+    "file": "Dedekind_Ideals_Fields_Modules_1863-1905_original_and_English.epub",
+    "title": "Richard Dedekind, Ideals, Fields and Modules, writings 1863–1905. English translation and original text",
+    "sha256": "d9eb18b9052cef02b78e795a7b56f4c335d26c468a21fc6f04751726a502c35d",
+    "math": 92954
+  },
+  {
+    "file": "Frobenius_Mathematical_Papers_1871-1917_original_and_English.epub",
+    "title": "Georg Frobenius, Mathematical Papers 1871–1917, with Dedekind’s letters to him. English translation and original text",
+    "sha256": "4a2047c50d960561f6eb7ebcf6dc7a92336b5e0f767f92344f6a214bbb7ffe18",
+    "math": 185381
+  },
+  {
+    "file": "Klein_Fricke_Elliptic_Modular_Functions_original_and_English.epub",
+    "title": "Felix Klein and Robert Fricke, Lectures on the Theory of Elliptic Modular Functions, volumes I and II. English translation and original text",
+    "sha256": "5f8003d23ffe57618ea765e9d85971c12e44a367feca7b9485c320516b71a9c5",
+    "math": 91055
+  }
+]

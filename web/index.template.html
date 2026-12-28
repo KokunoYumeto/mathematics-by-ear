@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#084e48">
+<meta name="description" content="Read mathematical books with your device’s voices. Open an EPUB or HTML file locally, or try six historical examples.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Mathematics by ear · Device reader</title>
+<link rel="manifest" href="app.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<style>@@device.css@@</style>
+<script type="application/json" id="maps">@@MAPS@@</script>
+<script>
+var SREfeature={locale:"en",domain:"clearspeak",style:"Fraction_GeneralEndFrac",json:"./",xpath:"./",
+    custom:(()=>{const files=JSON.parse(document.getElementById("maps").textContent);
+        return async function(lang){if(!(lang in files))throw Error("English rules only");return files[lang]}})()};
+</script>
+<script>@@vendor/sre.js@@</script><script>@@vendor/fflate.js@@</script>
+</head>
+<body>
+<a class="skip" href="#passage">Skip to text</a>
+<header><nav><strong>Mathematics by ear</strong><a href="#offline" id="cached">Offline help</a><a href="https://github.com/KokunoYumeto/mathematics-by-ear">GitHub</a></nav></header>
+<main><noscript>Turn on JavaScript for device speech, or <a href="audio/listen.mp3">listen to the recorded passages</a>.</noscript>
+<section class="top"><div><h1>Listen on your device</h1><p class="intro">Choose a voice installed on this device. Try a passage or open a book. Files stay on this device.</p></div>
+<div class="upload"><label for="file">Open a file</label><input id="file" type="file" accept=".epub,.html,.htm,.xhtml,.xml,.mml,.json,.txt,application/epub+zip,text/html,application/xhtml+xml,text/plain,application/json"><small>EPUB, HTML, MathML, text or speech script</small></div></section>
+<div class="row"><label for="chapter"><span id="booktitle">Six historical excerpts</span><select id="chapter"></select></label><button id="samples" hidden>Examples</button></div>
+<div id="alert" role="alert"></div>
+<section class="desk" aria-label="Speech controls">
+<div class="tools"><label>Voice on this device<select id="voices" disabled><option>Checking voices…</option></select></label>
+<label>Speed<select id="rate"><option value="0.7">0.7×</option><option value="0.85">0.85×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option><option value="1.5">1.5×</option><option value="1.8">1.8×</option></select></label></div>
+<div id="voiceNotice" class="small" role="status"></div>
+<div class="buttons"><button id="back" aria-label="Previous phrase">Back</button><button class="accent" id="play" disabled>Listen</button><button id="again" aria-label="Replay current phrase">Replay</button><button id="forward" aria-label="Next phrase">Next</button></div>
+<div class="bar"><span id="position"></span><label><input type="checkbox" id="detailed"> Detailed notation</label></div>
+<p class="small" id="progress" role="status"></p>
+</section>
+<section class="reading" aria-label="Current passage"><div class="bar"><span id="kind" class="tag"></span><button id="font" aria-pressed="false" aria-label="Large text">Aa</button></div>
+<h2 id="title"></h2><p id="context" class="small"></p>
+<div id="passage" tabindex="-1"></div>
+<div class="turn"><button id="previousPage">Previous section</button><label class="small" id="blockLabel">Passage <select id="block"></select></label><button id="nextPage">Next section</button></div>
+<details id="original"><summary id="originalName">Read the original</summary><div id="source"></div></details>
+<details><summary>What the voice will say</summary><div id="words"></div></details>
+<p id="note" class="small"></p>
+</section>
+<div class="alternatives" id="recordings"><h2>Listen to recordings</h2><p>Prefer a ready-made voice? Hear the same passages or follow Cantor’s diagonal argument in German and English with English narration.</p>
+<div id="audioOption" hidden><button id="saveAudio" data-digest="@@PLAYER_HASH@@">Save six passages offline · 6.2 MB</button><p class="small" role="status" id="audioStatus"></p></div>
+<a href="player.html">Six passages</a> <a href="comparison.html">Compare three readings</a> <a href="Cantor-listen.epub">Read-along EPUB</a><p>Hear one Frobenius paragraph in two Kokoro voices.</p><a href="audio/Frobenius-af_heart.mp3">Heart · US English</a><a href="audio/Frobenius-bm_george.mp3">George · British English</a></div>
+<details id="offline" open><summary>Use it without a connection</summary>
+<p id="storage" role="status">Checking whether this browser can save the reader.</p>
+<p>On your first visit, stay online until the reader is saved. Add this page to your home screen or bookmark it. Download a local voice in your phone’s speech settings and keep a copy of the book on the device. Open the saved page and test a passage in airplane mode. If installed as an app, open the app once while online too.</p>
+<p>The offline reader includes the six examples and the English speech rules. Open your own file again after closing the page. You can also save both recorded readings of the six passages here. The other recordings, EPUB and external links need a connection unless you download them separately. Browser storage can be cleared or evicted. No book or reading history is stored by this page.</p>
+<button id="reloadVoices">Refresh voice list</button> <a id="download" href="./index.html" download="mathematics-by-ear.html">Save standalone HTML</a></details>
+<details><summary>What works with my own book?</summary>
+<p>Open a DRM-free EPUB, a page saved as HTML or XHTML, MathML, text or a JSON speech script from the converter. The reader reflows text and displays native MathML. It reads a book one section at a time. Complex layout, linked notes, tables, pictures, raw TeX, PDFs and scanned formulas need other preparation. Language-specific math rules here are English. Some devices may stop speech in the background.</p>
+<p>For the examples, the author’s definitions guide the reading. The converter uses MathCAT and stores the resulting words beside the formula. The same wording is recognized when the whole source EPUB matches one of these editions exactly. For other passages, Speech Rule Engine runs here on the device. Unknown raised marks are read as superscripts. Authors’ conventions can change within a book. Check the original whenever a reading matters.</p>
+<p>A JSON speech script from the converter can carry alternative readings without any MP3. Choose that file to read its prepared text in a local voice.</p><p>The voice list uses the browser’s local-service flag. The page never selects a remote voice or silently falls back to one. The browser and operating system control the voice service.</p></details>
+<details><summary>Software notices</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">@@NOTICES@@</pre></details>
+<footer>English AI translations and AI-transcribed sources from six bilingual editions. <a href="https://github.com/KokunoYumeto/mathematics-by-ear/blob/main/SOURCES.md">Credits and software licences</a>. Generated under the coordination of Floris Alderliefste.</footer>
+</main><script type="application/json" id="data">@@READINGS@@</script>
+<script>@@book.js@@</script><script>@@device.js@@</script>
+</body></html>

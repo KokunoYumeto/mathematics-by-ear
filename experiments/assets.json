@@ -1,0 +1,130 @@
+[
+  {
+    "name": "libmathcat_py-64-3.13-win.zip",
+    "folder": "mc",
+    "url": "https://github.com/daisy/MathCATForPython/releases/download/V0.7.7/libmathcat_py-64-3.13-win.zip",
+    "size": 1620661,
+    "sha256": "6e3b8a42ea22b3fc57213bf6593afc0b490ca1033be5ffb8044d0ae60674fd85",
+    "upstream_digest": true
+  },
+  {
+    "name": "Rules.zip",
+    "folder": "mc",
+    "url": "https://github.com/daisy/MathCATForPython/releases/download/V0.7.7/Rules.zip",
+    "size": 1556401,
+    "sha256": "f61dd275428176e5a20fd3f61161f8a891d35e102c1bdcc5e457e1eb698501b7",
+    "upstream_digest": true
+  },
+  {
+    "name": "voices-v1.0.bin",
+    "folder": "ko",
+    "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+    "size": 28214398,
+    "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+    "upstream_digest": false
+  },
+  {
+    "name": "MODEL_CARD",
+    "folder": "pipervoices",
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/6992629d6fdfcf57cbf19cae34e747a532a390f6/en/en_US/hifi_tts_92/medium/MODEL_CARD",
+    "size": 1422,
+    "sha256": "62cafa98605100626d876aadcfd3dfa961cac263fa338b1fe17fe0989545e700",
+    "upstream_digest": false
+  },
+  {
+    "name": "en_US-hifi_tts_92-medium.onnx",
+    "folder": "pipervoices",
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/6992629d6fdfcf57cbf19cae34e747a532a390f6/en/en_US/hifi_tts_92/medium/en_US-hifi_tts_92-medium.onnx",
+    "size": 63221984,
+    "sha256": "14d19c09e5b08c9416ef856fd669118f91813b0772714e3d989adbd70f05ff91",
+    "upstream_digest": true
+  },
+  {
+    "name": "en_US-hifi_tts_92-medium.onnx.json",
+    "folder": "pipervoices",
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/6992629d6fdfcf57cbf19cae34e747a532a390f6/en/en_US/hifi_tts_92/medium/en_US-hifi_tts_92-medium.onnx.json",
+    "size": 6409,
+    "sha256": "e593b75cb2795f02e3094831754746d1a9a5abfeb1f05f948c8d1753874e288b",
+    "upstream_digest": false
+  },
+  {
+    "name": "MODEL_CARD",
+    "folder": "piper-de",
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/6992629d6fdfcf57cbf19cae34e747a532a390f6/de/de_DE/thorsten/medium/MODEL_CARD",
+    "size": 427,
+    "sha256": "c638118fb06eb07d59e60270097c250cf2de81a037320a8a6306fec652ad13b0",
+    "upstream_digest": false
+  },
+  {
+    "name": "de_DE-thorsten-medium.onnx",
+    "folder": "piper-de",
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/6992629d6fdfcf57cbf19cae34e747a532a390f6/de/de_DE/thorsten/medium/de_DE-thorsten-medium.onnx",
+    "size": 63221984,
+    "sha256": "fd270eb3d1ebf91d763f8a0f949b1b1bebdfefaea18c3aaf8577dd34536e064f",
+    "upstream_digest": true
+  },
+  {
+    "name": "de_DE-thorsten-medium.onnx.json",
+    "folder": "piper-de",
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/6992629d6fdfcf57cbf19cae34e747a532a390f6/de/de_DE/thorsten/medium/de_DE-thorsten-medium.onnx.json",
+    "size": 6455,
+    "sha256": "e5bb7410dcbbcc0be6f4544f6bc66612b315ab5cb3099ec44bb46d860bc7cca9",
+    "upstream_digest": false
+  },
+  {
+    "name": "MODEL_CARD",
+    "folder": "piper-es",
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/6992629d6fdfcf57cbf19cae34e747a532a390f6/es/es_ES/davefx/medium/MODEL_CARD",
+    "size": 418,
+    "sha256": "2d55d0d84100cde9d9ed88866c2625c89d333a45507d88aa8bae40f6de94c134",
+    "upstream_digest": false
+  },
+  {
+    "name": "es_ES-davefx-medium.onnx",
+    "folder": "piper-es",
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/6992629d6fdfcf57cbf19cae34e747a532a390f6/es/es_ES/davefx/medium/es_ES-davefx-medium.onnx",
+    "size": 63221984,
+    "sha256": "d2c9224e122321aac3c33343957fff4d0f465226cb74c66b0f520ca3f8c0dd07",
+    "upstream_digest": true
+  },
+  {
+    "name": "es_ES-davefx-medium.onnx.json",
+    "folder": "piper-es",
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/6992629d6fdfcf57cbf19cae34e747a532a390f6/es/es_ES/davefx/medium/es_ES-davefx-medium.onnx.json",
+    "size": 6175,
+    "sha256": "7d82d069eccca0f87963bd23c33166fe1ef6d24a6b231543931bfe692397f256",
+    "upstream_digest": false
+  },
+  {
+    "name": "MODEL_CARD",
+    "folder": "piper-fr",
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/6992629d6fdfcf57cbf19cae34e747a532a390f6/fr/fr_FR/siwis/medium/MODEL_CARD",
+    "size": 502,
+    "sha256": "f75d76ec577b5e7a49a7462883d31ef65383022387818a9a0b75bdaf90b9010c",
+    "upstream_digest": false
+  },
+  {
+    "name": "fr_FR-siwis-medium.onnx",
+    "folder": "piper-fr",
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/6992629d6fdfcf57cbf19cae34e747a532a390f6/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx",
+    "size": 63221984,
+    "sha256": "b1d946fd68d0347155fa59bce0a018924abbef3c1561181db45ca463d83963ef",
+    "upstream_digest": true
+  },
+  {
+    "name": "fr_FR-siwis-medium.onnx.json",
+    "folder": "piper-fr",
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/6992629d6fdfcf57cbf19cae34e747a532a390f6/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx.json",
+    "size": 6369,
+    "sha256": "3b3efdbcdcae930c40d8255527170ec5c87bf05e510b67f53d75fd028df40f43",
+    "upstream_digest": false
+  },
+  {
+    "name": "q8.onnx",
+    "folder": "ko",
+    "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/onnx/model_quantized.onnx",
+    "size": 92361116,
+    "sha256": "fbae9257e1e05ffc727e951ef9b9c98418e6d79f1c9b6b13bd59f5c9028a1478",
+    "upstream_digest": true
+  }
+]

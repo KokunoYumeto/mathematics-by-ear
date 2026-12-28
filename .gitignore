@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+models/
+recording/
+cache/
+*.pcm
+*.gguf
+*.onnx
+*.bin
+.env
+.env.*
+.DS_Store
+*.log

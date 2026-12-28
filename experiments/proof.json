@@ -1,0 +1,159 @@
+[
+  {
+    "n": 7,
+    "raw": "Indeed, let m and w be any two mutually exclusive characters. We consider a totality cap m of elements cap e is equal to; open paren; x sub 1, comma, x sub 2, comma, dot dot dot comma, x sub nu, comma, dot dot dot; close paren which depend on infinitely many coordinates x sub 1, x sub 2, …, x sub nu, …, each of which is either m or w. Let cap m be the totality of all elements cap e.",
+    "lines": [
+      {
+        "id": "c07-01",
+        "text": "Indeed, let m and w be any two mutually exclusive characters.",
+        "tts": "Indeed, let em and double you be any two mutually exclusive characters."
+      },
+      {
+        "id": "c07-02",
+        "text": "We consider a totality cap m of elements cap e equals open paren, x sub 1, x sub 2, and so on, x sub nu, and so on; close paren, which depend on infinitely many coordinates x sub 1, x sub 2, and so on, x sub nu, and so on, each of which is either m or w.",
+        "tts": "We consider a totality capital em of elements capital ee equals open parenthesis, ex sub 1, ex sub 2, and so on, ex sub new, and so on; close parenthesis, which depend on infinitely many coordinates ex sub 1, ex sub 2, and so on, ex sub new, and so on, each of which is either em or double you."
+      },
+      {
+        "id": "c07-03",
+        "text": "Let cap m be the totality of all elements cap e.",
+        "tts": "Let capital em be the totality of all elements capital ee."
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "raw": "The elements of cap m include, for example, the following three: 3 lines; line 1; cap e with label 1; is equal to; open paren; m comma, m comma, m comma, m comma, dot dot dot; close paren; comma; line 2; cap e with label 2; is equal to; open paren; w comma, w comma, w comma, w comma, dot dot dot; close paren; comma; line 3; cap e with label 3; is equal to; open paren; m comma, w comma, m comma, w comma, dot dot dot; close paren; dot I now claim that such a manifold cap m does not have the cardinality of the sequence 1, 2, …, nu, ….",
+    "lines": [
+      {
+        "id": "c08-01",
+        "text": "The elements of cap m include, for example, the following three.",
+        "tts": "The elements of capital em include, for example, the following three."
+      },
+      {
+        "id": "c08-02",
+        "text": "Line 1; cap e with label 1 equals open paren, m, m, m, m, and so on; close paren.",
+        "tts": "Line 1; capital ee with label 1 equals open parenthesis, em, em, em, em, and so on; close parenthesis."
+      },
+      {
+        "id": "c08-03",
+        "text": "Line 2; cap e with label 2 equals open paren, w, w, w, w, and so on; close paren.",
+        "tts": "Line 2; capital ee with label 2 equals open parenthesis, double you, double you, double you, double you, and so on; close parenthesis."
+      },
+      {
+        "id": "c08-04",
+        "text": "Line 3; cap e with label 3 equals open paren, m, w, m, w, and so on; close paren.",
+        "tts": "Line 3; capital ee with label 3 equals open parenthesis, em, double you, em, double you, and so on; close parenthesis."
+      },
+      {
+        "id": "c08-05",
+        "text": "I now claim that such a manifold cap m does not have the cardinality of the sequence 1, 2, and so on, nu, and so on.",
+        "tts": "I now claim that such a manifold capital em does not have the cardinality of the sequence 1, 2, and so on, new, and so on."
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "raw": "The following theorem shows this:",
+    "lines": [
+      {
+        "id": "c09-01",
+        "text": "The following theorem shows this:",
+        "tts": "The following theorem shows this:"
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "raw": "“If cap e sub 1, cap e sub 2, …, cap e sub nu, …is any singly infinite sequence of elements of the manifold cap m, there is always an element cap e sub 0 of cap m that agrees with none of the cap e sub nu.”",
+    "lines": [
+      {
+        "id": "c10-01",
+        "text": "If cap e sub 1, cap e sub 2, and so on, cap e sub nu, and so on, is any singly infinite sequence of elements of the manifold cap m, there is always an element cap e sub 0 of cap m that agrees with none of the cap e sub nu.",
+        "tts": "If capital ee sub 1, capital ee sub 2, and so on, capital ee sub new, and so on, is any singly infinite sequence of elements of the manifold capital em, there is always an element capital ee sub 0 of capital em that agrees with none of the capital ee sub new."
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "raw": "For the proof, let 5 lines; line 1; cap e sub 1; is equal to; open paren; eigh sub 1 comma, 1 end sub; comma; eigh sub 1 comma, 2 end sub; comma, dot dot dot comma; eigh sub 1 comma, nu end sub; comma, dot dot dot; close paren; comma; line 2; cap e sub 2; is equal to; open paren; eigh sub 2 comma, 1 end sub; comma; eigh sub 2 comma, 2 end sub; comma, dot dot dot comma; eigh sub 2 comma, nu end sub; comma, dot dot dot; close paren; comma; line 3; dot dot dot; line 4; cap e sub mu; is equal to; open paren; eigh sub mu comma, 1 end sub; comma; eigh sub mu comma, 2 end sub; comma, dot dot dot comma; eigh sub mu comma, nu end sub; comma, dot dot dot; close paren; dot; line 5; dot dot dot dot Here the eigh sub mu comma, nu end sub are m or w in a definite arrangement. Now define a sequence b sub 1, b sub 2, …, b sub nu, …, so that b sub nu too can only be m or w, and is different from eigh sub nu comma, nu end sub.",
+    "lines": [
+      {
+        "id": "c11-01",
+        "text": "For the proof, let cap e sub 1 equals open paren, eigh sub 1 comma 1 end subscript, eigh sub 1 comma 2 end subscript, and so on, eigh sub 1 comma nu end subscript, and so on; close paren.",
+        "tts": "For the proof, let capital ee sub 1 equals open parenthesis, eigh sub 1 comma 1 end subscript, eigh sub 1 comma 2 end subscript, and so on, eigh sub 1 comma new end subscript, and so on; close parenthesis."
+      },
+      {
+        "id": "c11-02",
+        "text": "cap e sub 2 equals open paren, eigh sub 2 comma 1 end subscript, eigh sub 2 comma 2 end subscript, and so on, eigh sub 2 comma nu end subscript, and so on; close paren.",
+        "tts": "capital ee sub 2 equals open parenthesis, eigh sub 2 comma 1 end subscript, eigh sub 2 comma 2 end subscript, and so on, eigh sub 2 comma new end subscript, and so on; close parenthesis."
+      },
+      {
+        "id": "c11-03",
+        "text": "And so on.",
+        "tts": "And so on."
+      },
+      {
+        "id": "c11-04",
+        "text": "cap e sub mu equals open paren, eigh sub mu comma 1 end subscript, eigh sub mu comma 2 end subscript, and so on, eigh sub mu comma nu end subscript, and so on; close paren.",
+        "tts": "capital ee sub mew equals open parenthesis, eigh sub mew comma 1 end subscript, eigh sub mew comma 2 end subscript, and so on, eigh sub mew comma new end subscript, and so on; close parenthesis."
+      },
+      {
+        "id": "c11-05",
+        "text": "And so on.",
+        "tts": "And so on."
+      },
+      {
+        "id": "c11-06",
+        "text": "Here the eigh sub mu comma nu end subscript are m or w in a definite arrangement.",
+        "tts": "Here the eigh sub mew comma new end subscript are em or double you in a definite arrangement."
+      },
+      {
+        "id": "c11-07",
+        "text": "Now define a sequence b sub 1, b sub 2, and so on, b sub nu, and so on, so that b sub nu can also only be m or w, and is different from eigh sub nu comma nu end subscript.",
+        "tts": "Now define a sequence bee sub 1, bee sub 2, and so on, bee sub new, and so on, so that bee sub new can also only be em or double you, and is different from eigh sub new comma new end subscript."
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "raw": "Thus if eigh sub nu comma, nu end sub; is equal to m, then b sub nu, is equal to w, and if eigh sub nu comma, nu end sub; is equal to w, then b sub nu, is equal to m.",
+    "lines": [
+      {
+        "id": "c12-01",
+        "text": "Thus if eigh sub nu comma nu end subscript equals m, then b sub nu equals w, and if eigh sub nu comma nu end subscript equals w, then b sub nu equals m.",
+        "tts": "Thus if eigh sub new comma new end subscript equals em, then bee sub new equals double you, and if eigh sub new comma new end subscript equals double you, then bee sub new equals em."
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "raw": "Now consider the element cap e sub 0; is equal to; open paren; b sub 1, comma, b sub 2, comma, b sub 3, comma, dot dot dot; close paren of cap m. We see at once that the equation cap e sub 0; is equal to cap e sub mu cannot hold for any positive whole-number value of mu, for otherwise, for that mu and for all whole-number values of nu, we would have b sub nu, is equal to, eigh sub mu comma, nu end sub and so in particular b sub mu, is equal to, eigh sub mu comma, mu end sub which the definition of b sub nu rules out. It follows directly from this theorem that the totality of all elements of cap m cannot be put in the form of a sequence: cap e sub 1, cap e sub 2, …, cap e sub nu, …, for otherwise we would face the contradiction that a thing cap e sub 0 would both be an element of cap m and not be an element of cap m.",
+    "lines": [
+      {
+        "id": "c13-01",
+        "text": "Now consider the element cap e sub 0 equals open paren, b sub 1, b sub 2, b sub 3, and so on; close paren of cap m.",
+        "tts": "Now consider the element capital ee sub 0 equals open parenthesis, bee sub 1, bee sub 2, bee sub 3, and so on; close parenthesis of capital em."
+      },
+      {
+        "id": "c13-02",
+        "text": "We see at once that the equation cap e sub 0 equals cap e sub mu cannot hold for any positive whole-number value of mu, for otherwise, for that mu and for all whole-number values of nu, we would have b sub nu equals eigh sub mu comma nu end subscript,",
+        "tts": "We see at once that the equation capital ee sub 0 equals capital ee sub mew cannot hold for any positive whole-number value of mew, for otherwise, for that mew and for all whole-number values of new, we would have bee sub new equals eigh sub mew comma new end subscript,"
+      },
+      {
+        "id": "c13-03",
+        "text": "and so in particular b sub mu equals eigh sub mu comma mu end subscript, which the definition of b sub nu rules out.",
+        "tts": "and so in particular bee sub mew equals eigh sub mew comma mew end subscript, which the definition of bee sub new rules out."
+      },
+      {
+        "id": "c13-04",
+        "text": "It follows directly from this theorem that the totality of all elements of cap m cannot be put in the form of a sequence: cap e sub 1, cap e sub 2, and so on, cap e sub nu, and so on,",
+        "tts": "It follows directly from this theorem that the totality of all elements of capital em cannot be put in the form of a sequence: capital ee sub 1, capital ee sub 2, and so on, capital ee sub new, and so on,"
+      },
+      {
+        "id": "c13-05",
+        "text": "for otherwise we would face the contradiction that a thing cap e sub 0 would both be an element of cap m and not be an element of cap m.",
+        "tts": "for otherwise we would face the contradiction that a thing capital ee sub 0 would both be an element of capital em and not be an element of capital em."
+      }
+    ]
+  }
+]

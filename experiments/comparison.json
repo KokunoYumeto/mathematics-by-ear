@@ -1,0 +1,192 @@
+[
+  {
+    "id": "prime",
+    "desc": "Where the fraction ends",
+    "ref": "Dedekind · 1852 · after equation 11",
+    "source": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mfrac><mrow><mi>ν</mi><mo lspace=\"0em\" rspace=\"0em\">−</mo><mi>μ</mi></mrow><mn>2</mn></mfrac><mo lspace=\"0.2222em\" rspace=\"0.2222em\">+</mo><msup><mi>b</mi><mo lspace=\"0em\" rspace=\"0em\">′</mo></msup></math>",
+    "braille": "⠃⠀⠨⠅⠀⠹⠨⠝⠤⠨⠍⠌⠆⠼⠬⠃⠄",
+    "hint": [
+      [
+        "b",
+        "′",
+        "prime"
+      ]
+    ],
+    "tuned_raw": "b is equal to; the fraction with numerator; nu minus mu; and denominator 2; end fraction; plus b prime",
+    "tuned_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mfrac><mrow><mi>ν</mi><mo lspace=\"0em\" rspace=\"0em\">−</mo><mi>μ</mi></mrow><mn>2</mn></mfrac><mo lspace=\"0.2222em\" rspace=\"0.2222em\">+</mo><msup><mi>b</mi><mo lspace=\"0em\" rspace=\"0em\">′</mo></msup></math>",
+    "texts": {
+      "claude": "b equals the fraction with numerator nu minus mu and denominator 2 plus b prime",
+      "mathcat": "b is equal to; the fraction with numerator; nu minus mu; and denominator 2; plus b prime",
+      "guided": "bee is equal to; the fraction with numerator; new minus mew; and denominator 2; end fraction; plus bee prime"
+    }
+  },
+  {
+    "id": "case",
+    "desc": "A letter and a collection",
+    "ref": "Cantor · 1892 · first definitions",
+    "source": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>",
+    "braille": "⠰⠠⠍",
+    "hint": [],
+    "tuned_raw": "Indeed, let m and w be any two mutually exclusive characters. We consider a totality cap m of elements",
+    "tuned_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>M</mi></math>",
+    "texts": {
+      "claude": "Indeed, let m and w be any two mutually exclusive characters. We consider a totality M of elements",
+      "mathcat": "Indeed, let m and w be any two mutually exclusive characters. We consider a totality cap m of elements",
+      "guided": "Indeed, let em and double you be any two mutually exclusive characters. We consider a totality capital em of elements"
+    }
+  },
+  {
+    "id": "labels",
+    "desc": "A label or a power",
+    "ref": "Cantor · 1892 · first example of three",
+    "source": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable displaystyle=\"true\"><mtr><mtd><msup><mi>E</mi><mrow><mtext>I</mtext></mrow></msup></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">,</mo></mtd></mtr><mtr><mtd><msup><mi>E</mi><mrow><mtext>II</mtext></mrow></msup></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">,</mo></mtd></mtr><mtr><mtd><msup><mi>E</mi><mrow><mtext>III</mtext></mrow></msup></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">.</mo></mtd></mtr></mtable></math>",
+    "braille": "⠠⠑⠘⠠⠊⠀⠨⠅⠀⠷⠍⠠⠀⠍⠠⠀⠍⠠⠀⠍⠠⠀⠄⠄⠄⠾⠠⠀⣍⠠⠑⠘⠠⠠⠊⠊⠀⠨⠅⠀⠷⠺⠠⠀⠺⠠⠀⠺⠠⠀⠺⠠⠀⠄⠄⠄⠾⠠⠀⣍⠠⠑⠘⠠⠠⠊⠊⠊⠀⠨⠅⠀⠷⠍⠠⠀⠺⠠⠀⠍⠠⠀⠺⠠⠀⠄⠄⠄⠾⠸⠲",
+    "hint": [
+      [
+        "E",
+        "I",
+        "label"
+      ],
+      [
+        "E",
+        "II",
+        "label"
+      ],
+      [
+        "E",
+        "III",
+        "label"
+      ]
+    ],
+    "tuned_raw": "The elements of cap m include, for example, the following three: 3 lines; line 1; cap e with label 1; is equal to; open paren; m comma, m comma, m comma, m comma, dot dot dot; close paren",
+    "tuned_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable displaystyle=\"true\"><mtr><mtd><msup intent=\"_with_label:infix($base,$tag)\"><mi arg=\"base\">E</mi><mrow arg=\"tag\" intent=\"1\"><mtext>I</mtext></mrow></msup></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">,</mo></mtd></mtr><mtr><mtd><msup intent=\"_with_label:infix($base,$tag)\"><mi arg=\"base\">E</mi><mrow arg=\"tag\" intent=\"2\"><mtext>II</mtext></mrow></msup></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">,</mo></mtd></mtr><mtr><mtd><msup intent=\"_with_label:infix($base,$tag)\"><mi arg=\"base\">E</mi><mrow arg=\"tag\" intent=\"3\"><mtext>III</mtext></mrow></msup></mtd><mtd><mi/><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mo stretchy=\"false\">(</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>m</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>w</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mo lspace=\"0em\" rspace=\"0em\">…</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0em\" rspace=\"0em\">.</mo></mtd></mtr></mtable></math>",
+    "texts": {
+      "claude": "The elements of M include, for example, the following three: 3 lines. Line 1: E superscript one equals open parenthesis m, m, m, m, dot dot dot close parenthesis",
+      "mathcat": "The elements of cap m include, for example, the following three: 3 lines; line 1; cap e raised to the cap i power; is equal to; open paren; m comma, m comma, m comma, m comma, dot dot dot; close paren",
+      "guided": "The elements of capital em include, for example, the following three: 3 lines; line 1; capital ee with label 1; is equal to; open parenthesis; em comma, em comma, em comma, em comma, dot dot dot; close parenthesis"
+    }
+  },
+  {
+    "id": "diagonal",
+    "desc": "The two indices on the diagonal",
+    "ref": "Cantor · 1892 · choice of the diagonal",
+    "source": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>a</mi><mrow><mi>ν</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>ν</mi></mrow></msub><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mi>m</mi></math>",
+    "braille": "⠁⠰⠨⠝⠪⠨⠝⠀⠨⠅⠀⠍",
+    "hint": [],
+    "tuned_raw": "Thus if eigh sub nu comma, nu end sub; is equal to m, then b sub nu, is equal to w, and if eigh sub nu comma, nu end sub; is equal to w, then b sub nu, is equal to m.",
+    "tuned_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>a</mi><mrow><mi>ν</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo><mi>ν</mi></mrow></msub><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mi>m</mi></math>",
+    "texts": {
+      "claude": "Thus if a sub nu, nu equals m, then b sub nu equals w, and if a sub nu, nu equals w, then b sub nu equals m.",
+      "mathcat": "Thus if eigh sub nu comma, nu end sub; is equal to m, then b sub nu, is equal to w, and if eigh sub nu comma, nu end sub; is equal to w, then b sub nu, is equal to m.",
+      "guided": "Thus if eigh sub new comma, new end sub; is equal to em, then bee sub new, is equal to double you, and if eigh sub new comma, new end sub; is equal to double you, then bee sub new, is equal to em."
+    }
+  },
+  {
+    "id": "integral",
+    "desc": "What the denominator includes",
+    "ref": "Dedekind · 1852 · equation 9",
+    "source": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>b</mi><mo stretchy=\"false\">)</mo><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><msubsup><mo lspace=\"0em\" rspace=\"0.1667em\">∫</mo><mrow><mn>0</mn></mrow><mrow><mi mathvariant=\"normal\">∞</mi></mrow></msubsup><mfrac><mrow><mn>1</mn><mo lspace=\"0.2222em\" rspace=\"0.2222em\">−</mo><msup><mi>x</mi><mrow><mi>μ</mi></mrow></msup></mrow><mrow><mn>1</mn><mo lspace=\"0.2222em\" rspace=\"0.2222em\">−</mo><msup><mi>x</mi><mrow><mi>ν</mi></mrow></msup></mrow></mfrac><msup><mi>x</mi><mrow><mi>b</mi><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>1</mn></mrow></msup><mi>d</mi><mi>x</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo></math>",
+    "braille": "⠨⠈⠋⠷⠃⠾⠀⠨⠅⠀⠮⠰⠴⠘⠠⠿⠐⠹⠂⠤⠭⠘⠨⠍⠐⠌⠂⠤⠭⠘⠨⠝⠐⠼⠭⠘⠃⠤⠂⠐⠙⠭⠠",
+    "hint": [
+      [
+        "x",
+        "μ",
+        "power"
+      ],
+      [
+        "x",
+        "ν",
+        "power"
+      ],
+      [
+        "x",
+        "b−1",
+        "power"
+      ],
+      [
+        "∫",
+        "0,∞",
+        "bounds"
+      ]
+    ],
+    "tuned_raw": "phi of b is equal to; the integral from 0, to infinity of; the fraction with numerator; 1 minus x to the mu-th power; and denominator 1 minus x to the nu-th power; end fraction; times, x raised to the b minus 1 power, d x",
+    "tuned_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>b</mi><mo stretchy=\"false\">)</mo><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><msubsup><mo lspace=\"0em\" rspace=\"0.1667em\">∫</mo><mrow><mn>0</mn></mrow><mrow><mi mathvariant=\"normal\">∞</mi></mrow></msubsup><mfrac><mrow><mn>1</mn><mo lspace=\"0.2222em\" rspace=\"0.2222em\">−</mo><msup><mi>x</mi><mrow><mi>μ</mi></mrow></msup></mrow><mrow><mn>1</mn><mo lspace=\"0.2222em\" rspace=\"0.2222em\">−</mo><msup><mi>x</mi><mrow><mi>ν</mi></mrow></msup></mrow></mfrac><msup><mi>x</mi><mrow><mi>b</mi><mo lspace=\"0em\" rspace=\"0em\">−</mo><mn>1</mn></mrow></msup><mi>d</mi><mi>x</mi><mo lspace=\"0em\" rspace=\"0em\">,</mo></math>",
+    "texts": {
+      "claude": "phi of b equals the integral from 0 to infinity of the fraction with numerator 1 minus x to the mu-th power and denominator 1 minus x to the nu-th power x raised to the b minus 1 power, d x",
+      "mathcat": "phi of b is equal to; the integral from 0, to infinity of; the fraction with numerator; 1 minus x to the mu-th power; and denominator 1 minus x to the nu-th power; times, x raised to the b minus 1 power, d x",
+      "guided": "fye of bee is equal to; the integral from 0, to infinity of; the fraction with numerator; 1 minus ex to the power of mew; and denominator 1 minus ex to the power of new; end fraction; times, ex raised to the bee minus 1 power, dee ex"
+    }
+  },
+  {
+    "id": "interval",
+    "desc": "A closed interval",
+    "ref": "Cantor · 1892 · real magnitudes",
+    "source": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo lspace=\"0em\" rspace=\"0.2778em\">≧</mo><mn>0</mn></math>",
+    "braille": "⠨⠂⠨⠅⠀⠼⠴",
+    "hint": [],
+    "tuned_raw": "Let cap l, for example, be a linear continuum, say the totality of all real numerical magnitudes z that are greater than over equal to 0 and less than over equal to 1.",
+    "tuned_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo lspace=\"0em\" rspace=\"0.2778em\">≧</mo><mn>0</mn></math>",
+    "texts": {
+      "claude": "Let L, for example, be a linear continuum, say the totality of all real numerical magnitudes z that are greater than or equal to 0 and is less than or equal to 1.",
+      "mathcat": "Let cap l, for example, be a linear continuum, say the totality of all real numerical magnitudes z that are greater than over equal to 0 and less than over equal to 1.",
+      "guided": "Let capital ell, for example, be a linear continuum, say the totality of all real numerical magnitudes zee that are greater than or equal to 0 and less than or equal to 1."
+    }
+  },
+  {
+    "id": "function",
+    "desc": "Function arguments",
+    "ref": "Cantor · 1892 · the proposed correspondence",
+    "source": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>z</mi><mo stretchy=\"false\">)</mo></math>",
+    "braille": "⠋⠷⠭⠾⠀⠨⠅⠀⠨⠈⠋⠷⠭⠠⠀⠵⠾",
+    "hint": [],
+    "tuned_raw": "f of x is equal to; phi of, open paren x comma, z, close paren",
+    "tuned_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo lspace=\"0.2778em\" rspace=\"0.2778em\">=</mo><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo lspace=\"0em\" rspace=\"0.1667em\">,</mo><mi>z</mi><mo stretchy=\"false\">)</mo></math>",
+    "texts": {
+      "claude": "f of x equals phi of x, z",
+      "mathcat": "f of x is equal to; phi of, open paren x comma, z, close paren",
+      "guided": "f of ex is equal to; fye of, open parenthesis ex comma, zee, close parenthesis"
+    }
+  },
+  {
+    "id": "index",
+    "desc": "A variable distinguished by an index",
+    "ref": "Cantor · 1878 · auxiliary variables after Theorem F",
+    "source": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>f</mi><mrow><mo stretchy=\"false\">(</mo><mi>ν</mi><mo stretchy=\"false\">)</mo></mrow></msup></math>",
+    "braille": "⠋⠘⠷⠨⠝⠾",
+    "hint": [
+      [
+        "f",
+        "(ν)",
+        "index"
+      ]
+    ],
+    "tuned_raw": "f with index nu",
+    "tuned_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup intent=\"_with_index:infix($base,$tag)\"><mi arg=\"base\">f</mi><mrow arg=\"tag\"><mo stretchy=\"false\">(</mo><mi>ν</mi><mo stretchy=\"false\">)</mo></mrow></msup></math>",
+    "texts": {
+      "claude": "f superscript nu",
+      "mathcat": "f raised to the open paren nu close paren power",
+      "guided": "f with index new"
+    }
+  },
+  {
+    "id": "derivative",
+    "desc": "A derivative written with two primes",
+    "ref": "Dedekind · 1852 · second derivative after equation 11",
+    "source": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>φ</mi><mo lspace=\"0em\" rspace=\"0em\">″</mo></msup><mo stretchy=\"false\">(</mo><mi>b</mi><mo stretchy=\"false\">)</mo></math>",
+    "braille": "⠨⠈⠋⠄⠄⠷⠃⠾",
+    "hint": [
+      [
+        "φ",
+        "″",
+        "derivative"
+      ]
+    ],
+    "tuned_raw": "phi double prime, of b",
+    "tuned_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>φ</mi><mo lspace=\"0em\" rspace=\"0em\">″</mo></msup><mo stretchy=\"false\">(</mo><mi>b</mi><mo stretchy=\"false\">)</mo></math>",
+    "texts": {
+      "claude": "phi double prime of b",
+      "mathcat": "phi double prime, of b",
+      "guided": "fye double prime, of bee"
+    }
+  }
+]

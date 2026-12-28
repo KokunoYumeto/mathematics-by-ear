@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.mp3 binary
+*.epub binary
+*.otf binary
+*.png binary
+web/vendor/* -text
+web/epub/** -text
