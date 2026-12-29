@@ -1,4 +1,4 @@
-const prefix="mathematics-by-ear-core-",key=prefix+"fc9447eaa1bcf36b",assets=["index.html","icon-192.png","icon-512.png","app.webmanifest"];
+const prefix="mathematics-by-ear-core-",key=prefix+"89c1d46ae47b4308",assets=["index.html","icon-192.png","icon-512.png","app.webmanifest"];
 const root=new URL("./",self.location.href);
 const urls=assets.map(name=>new URL(name,root).href);
 const player=new URL("player.html",root).href;

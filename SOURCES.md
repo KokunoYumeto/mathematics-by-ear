@@ -1,5 +1,9 @@
 # Sources, authorship and reuse
 
+## Library
+
+The [catalogue](https://kokunoyumeto.github.io/mathematical-classics-epub/) and its [book records](https://kokunoyumeto.github.io/mathematical-classics-epub/books.json) supply the covers, editions and estimates of reading time. Claude Opus 5.6 at Max prepares the EPUB series and the spoken formula text. Each volume carries its own author, AI transcription, AI translation, software and edition credits. The library stores the supplied file unchanged. OpenAI Codex (GPT-6.3 Astra at Ultra) created the library, continuous reading view and phone checks.
+
 ## Texts
 
 The recordings draw on the bilingual EPUBs of 28 December 2026. Each is a selection of passages, with a matching AI-transcribed original and English AI translation. The links below point to a fixed revision of the corresponding collected editions. The [catalogue](samples/catalog.json) identifies the actual EPUB files, their SHA-256 digests, the original and English paragraph anchors, and the sample files. The [comparison data](experiments/comparison.json) identify the other formula excerpts.

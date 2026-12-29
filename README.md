@@ -4,6 +4,12 @@
 
 Follow the ideas in a mathematical text without keeping your eyes on a screen. When a symbol matters, replay the phrase, hear more of the notation, or look at the typeset formula. This is an experimental reader. You can try it on a phone without an account, a desktop or a paid speech service.
 
+## Choose a book
+
+[Start with Dedekind’s two booklets](https://kokunoyumeto.github.io/mathematics-by-ear/?book=dedekind-booklets) · [Read Cantor](https://kokunoyumeto.github.io/mathematics-by-ear/?book=cantor) · [Browse the source editions](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
+Open **Library** and tap **Save & open**. A direct book link also saves a copy. Select a section by title and tap a paragraph to listen. The highlight follows the reading. Choose **Original** or follow the language link next to a paragraph to read its counterpart. The voice menu favours a matching local voice. Under **Voice, speed and sleep timer**, choose a speed, set a timer or turn off automatic continuation. **Return** takes you back after following a note or a language link.
+
 ## Try it on your phone
 
 <a href="https://kokunoyumeto.github.io/mathematics-by-ear/"><img align="right" width="172" height="172" src="phone-reader.png" alt="Scan to open Mathematics by ear on your phone"></a>
@@ -23,13 +29,14 @@ Return to the reader and tap **Refresh voice list** under **Phone setup**. Brows
 2. Try **An indexed variable** by Georg Cantor. Switch on **Detailed notation** to hear how the index is printed.
 3. Save an unencrypted EPUB or HTML file on your phone. Tap **Open a file** and choose a section. Test it in airplane mode before going offline for an extended period.
 
-The reader saves its software, English speech rules and six excerpts in the browser. Files you open stay on your device. Reopen the book when you return. The browser may clear its cache. Lock-screen playback, local voice availability and support for downloaded HTML vary by device. Keep a [standalone copy of the reader](https://raw.githubusercontent.com/KokunoYumeto/mathematics-by-ear/main/docs/index.html) where your browser supports local HTML.
+The reader saves its software, English rules and six examples. **Saved offline** applies to the reader. Each book must also appear under **On this device**. The browser stores your imported files, selected passage, phrase, voice and speed for each book. Use **Remove** to delete a library copy and its place on a shared device. Private browsing and storage limits can prevent saving. Keep a separate copy of your own books. For uninterrupted device speech keep the page visible. See [screen lock and storage](GUIDE.md#what-if-the-screen-locks). Keep a [standalone copy of the reader](https://raw.githubusercontent.com/KokunoYumeto/mathematics-by-ear/main/docs/index.html) where your browser supports local HTML.
 
 ## What happens to a formula?
 
 The same superscript can be an index, a derivative order or an exponent. In the 1878 passage, Cantor introduces auxiliary variables and gives each a range. That is why the listener hears **“f with index nu.”** In the Tenth Supplement, Dedekind has just discussed roots and a positive rational exponent. The listener hears **“alpha to the power of r.”** These are editorial readings based on the authors’ words. Their exact historical pronunciation is unknown.
 
-- **An ordinary book** goes through the browser’s local copy of Speech Rule Engine. Unknown raised marks are read as superscripts. The app displays native MathML and reflows text for a narrow screen. Figures, tables, unusual notation, footnotes and page layout can require the source edition. Raw TeX, scans, protected EPUBs and PDF are outside the reader’s scope.
+- **A book with speech text** supplies the short reading in MathML `alttext`, or in the surrounding `data-alttext` for a formula broken over several lines. The group is read once. Switch to **Detailed notation** to hear the structure. Words supplied by an edition can still contain mistakes.
+- **An ordinary book** goes through the browser’s local copy of Speech Rule Engine. Unknown raised marks are read as superscripts. The app displays native MathML and reflows text for a narrow screen. The reader displays embedded drawings and tables and follows internal links. Check unusual layouts and notation in the source edition. Raw TeX, scans, protected EPUBs and PDF are outside the reader’s scope.
 - **A prepared passage** carries words for the notation. The desktop converter uses MathCAT and can save the result as a small JSON script, which the phone can open directly. A reader can choose a different voice without preparing the book again. The six built-in examples also match their exact source volumes.
 - **A recording** gives consistent pronunciation. The two recorded modes have 19 aligned replay points. The separate Cantor EPUB synchronizes seven English paragraphs with audio and links each one to the German.
 
@@ -43,6 +50,10 @@ The same superscript can be an index, a derivative order or an exponent. In the 
 | Cantor’s diagonal argument for sequences | [English narration, 3:52](https://kokunoyumeto.github.io/mathematics-by-ear/audio/Cantor-diagonal.mp3) |
 
 The phone reader uses device speech. For a phone without a local voice, choose **Save six passages offline** on the reader page while connected. This optional 6.2 MB download keeps both recorded readings in the browser. The other audio links are separate downloads. The four-language comparison includes English, German, French and Spanish examples. The automatic reader’s math rules are English.
+
+## What has been tested
+
+In a phone-sized Chromium browser we saved and reopened the eight initial catalogue books offline. The parser loaded 1,219 sections and resolved 85,113 internal links in those copies. Tests covered a local file, voice selection, switching between corresponding passages, continuation, the timer, reopening and removing books. Device speech used simulated voices. These checks cover the controls and structure. They do not establish that every spoken formula is correct. We have no physical iPhone, Android, screen reader or lock-screen test result yet.
 
 ## Build or extend the reader
 

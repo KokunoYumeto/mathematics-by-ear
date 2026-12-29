@@ -58,7 +58,7 @@ const local=http.createServer((req,res)=>{
   assert.equal(await p.locator('#chapter option').count(),6);
   await p.selectOption('#chapter',{index:4});assert.match(await label(),/to the power of r/);
   await file('cantor.epub',path.join(dir,"Cantor-listen.epub"),"Georg Cantor");console.log('EPUB sections',await p.locator('#chapter option').count());
-  await p.selectOption('#chapter',{label:'en'});console.log('Cantor reflowed blocks',await p.locator('#block option').count());
+  await p.selectOption('#chapter',{label:'English AI translation with narration'});console.log('Cantor reflowed blocks',await p.locator('#block option').count());
   await p.selectOption('#block',{index:2});console.log('Cantor', (await label()).slice(0,119));
   await p.evaluate(()=>{speechSynthesis.list=speechSynthesis.list.slice(0,1);speechSynthesis.dispatchEvent(new Event('voiceschanged'))});
   assert(await p.locator('#play').isDisabled());assert.deepEqual(errors,[]);
