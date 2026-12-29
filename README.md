@@ -6,10 +6,22 @@ Follow the ideas in a mathematical text without keeping your eyes on a screen. W
 
 ## Try it on your phone
 
-1. Open the reader once while connected. Wait for **Saved offline**. Bookmark it or add it to your home screen. If you launch it as a separate app, open that copy once online as well.
-2. Select a voice and tap **Listen**. The list shows voices your browser identifies as local. If it is empty, check the device’s offline speech settings and refresh the list.
-3. Try **An indexed variable** by Georg Cantor. Switch on **Detailed notation** to hear how the index is printed.
-4. Save an unencrypted EPUB or HTML file on your phone. Tap **Open a file**. Choose a section or jump to a passage. Test it in airplane mode before going offline for an extended period.
+<a href="https://kokunoyumeto.github.io/mathematics-by-ear/"><img align="right" width="172" height="172" src="phone-reader.png" alt="Scan to open Mathematics by ear on your phone"></a>
+
+Scan the QR code or [open the reader](https://kokunoyumeto.github.io/mathematics-by-ear/). If the voice menu lists a local English voice, select it and tap **Listen**. The reader runs in your browser. You don’t need a separate EPUB app, MathCAT or a paid service.
+
+If the QR code opened in another app’s preview, open the link in your phone’s browser. If there’s no English voice, try the [phone setup guide](https://kokunoyumeto.github.io/mathematics-by-ear/#phone-setup).
+
+- **iPhone** · Open in [Safari](https://apps.apple.com/app/safari/id1146562112). Under **Settings → Accessibility → [Read & Speak](https://support.apple.com/en-us/guide/iphone/iph96b214f0/ios) → Voices**, choose an English voice. Some versions call this [Spoken Content](https://support.apple.com/en-us/111798).
+- **Android** · Open in [Chrome](https://play.google.com/store/apps/details?id=com.android.chrome). Search Settings for [Text-to-speech output](https://support.google.com/accessibility/android/answer/6006983?hl=en) and choose **Install voice data** for English. If you need a speech engine, [Speech Recognition & Synthesis from Google](https://play.google.com/store/apps/details?id=com.google.android.tts) is one option.
+
+Return to the reader and tap **Refresh voice list** under **Phone setup**. Browsers can expose different voices. You can always [play the six recordings](https://kokunoyumeto.github.io/mathematics-by-ear/player.html) without a speech engine.
+
+### Read offline
+
+1. Wait for **Saved offline**. Bookmark the page or add it to your home screen. If you launch it as a separate app, open that copy once online as well.
+2. Try **An indexed variable** by Georg Cantor. Switch on **Detailed notation** to hear how the index is printed.
+3. Save an unencrypted EPUB or HTML file on your phone. Tap **Open a file** and choose a section. Test it in airplane mode before going offline for an extended period.
 
 The reader saves its software, English speech rules and six excerpts in the browser. Files you open stay on your device. Reopen the book when you return. The browser may clear its cache. Lock-screen playback, local voice availability and support for downloaded HTML vary by device. Keep a [standalone copy of the reader](https://raw.githubusercontent.com/KokunoYumeto/mathematics-by-ear/main/docs/index.html) where your browser supports local HTML.
 

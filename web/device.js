@@ -14,7 +14,13 @@ function voices(){
  else if(active)stop();
  if(!list.length)$('voices').append(new Option("No local voices found",""));
  $('voices').disabled=!list.length;
- $('voiceNotice').textContent=list.length?"":"Install an offline English voice in your speech settings and tap Refresh voice list below. You can still read the text and use the recorded examples.";
+ const english=list.filter(v=>/^en(?:[-_]|$)/i.test(v.lang)).length;
+ $('voiceNotice').hidden=english>0;
+ if($('voiceResult').textContent){
+   $('voiceResult').textContent=english
+    ?(english===1?"One local English voice is available.":english+" local English voices are available.")+" Choose a voice below and tap Listen."
+    :"This browser reports no local English voice. Check the voice download or try reopening the reader.";
+ }
  state();
 }
 function state(){
@@ -140,7 +146,16 @@ $('block').onchange=()=>{stop();render($('block').selectedIndex)};
 $('chapter').onchange=()=>choose($('chapter').selectedIndex);
 $('font').onclick=()=>{$('font').setAttribute("aria-pressed",String(document.body.classList.toggle("large")))};
 $('samples').onclick=()=>{loading++;install(demo)};
-$('reloadVoices').onclick=voices;
+$('reloadVoices').onclick=()=>{$('voiceResult').textContent="Checking voices…";voices()};
+function openSetup(){
+ const panel=$("phone-setup");
+ panel.open=true;
+ panel.querySelector("summary").focus({preventScroll:true});
+ panel.scrollIntoView({block:"start"});
+}
+for(const link of document.querySelectorAll('a[href="#phone-setup"]'))link.addEventListener("click",openSetup);
+if(location.hash==="#phone-setup")openSetup();
+window.addEventListener("hashchange",()=>{if(location.hash==="#phone-setup")openSetup()});
 for(const control of ['detailed','voices','rate'])$(control).onchange=()=>{
  const resume=active;stop();if(control==='detailed'&&rows.length)render(block,0);if(resume&&units.length)speak();
 };

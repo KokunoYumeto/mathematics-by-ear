@@ -62,6 +62,18 @@ const local=http.createServer((req,res)=>{
   await p.selectOption('#block',{index:2});console.log('Cantor', (await label()).slice(0,119));
   await p.evaluate(()=>{speechSynthesis.list=speechSynthesis.list.slice(0,1);speechSynthesis.dispatchEvent(new Event('voiceschanged'))});
   assert(await p.locator('#play').isDisabled());assert.deepEqual(errors,[]);
+  await p.click("#showSetup");
+  assert(await p.locator("#reloadVoices").isVisible());
+  assert.equal(await p.locator('#phone-setup a[href^="https://"]').count(),6);
+  await p.click("#reloadVoices");
+  assert.match(await p.locator("#voiceResult").textContent(),/no local English voice/);
+  await p.evaluate(()=>speechSynthesis.list.push({lang:'en-US',name:'Downloaded',localService:true,voiceURI:'downloaded'}));
+  await p.click("#reloadVoices");
+  assert.match(await p.locator("#voiceResult").textContent(),/One local English voice/);
+  assert(await p.locator("#voiceNotice").isHidden());
+  assert(await p.locator("#play").isEnabled());
+  assert.equal(await p.locator("#voices option").count(),1);
+  console.log("Offline phone setup and voice refresh passed.");
   console.log("PASS. Installed offline, simulated voices, 6 local samples, unprepared text, HTML, new speech script, EPUB, no network voice.");
   const audio=await c.newPage();
   audio.on('pageerror',e=>errors.push(e.message));

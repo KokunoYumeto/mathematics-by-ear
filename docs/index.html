@@ -26,7 +26,7 @@ button.accent,.upload label{background:var(--accent);color:var(--bg);border-colo
 .math{display:inline-block;max-width:100%;vertical-align:middle;overflow:auto;line-height:1.2;padding:.18rem .1rem}.math.block{display:block;padding:.68rem}
 math{font-family:"Cambria Math",math}#words button{width:100%;padding:.55rem .65rem;text-align:left;line-height:1.55;font-weight:400;margin:.2rem 0;overflow-wrap:anywhere}button[aria-current=true],#font[aria-pressed=true]{color:var(--accent);background:var(--wash)}
 details{border-top:1px solid var(--line);padding:.4rem 0}.turn{margin:1.25rem 0;gap:.5rem;align-items:end}.turn button,.turn select{font-size:.9rem}
-.alternatives{margin:2rem 0 1.4rem}.alternatives a{display:inline-block;margin:.4rem 1rem .4rem 0;font-weight:600}footer{margin-top:1.4rem;border-top:1px solid var(--line);padding:1rem 0;color:var(--sub);font-size:.9rem}#offline{padding-bottom:1rem}#download{display:inline-block;margin:.6rem}#cached{font-size:.84rem}#voiceNotice{margin-top:.5rem}#voiceNotice:empty{margin:0}
+.alternatives{margin:2rem 0 1.4rem}.alternatives a{display:inline-block;margin:.4rem 1rem .4rem 0;font-weight:600}footer{margin-top:1.4rem;border-top:1px solid var(--line);padding:1rem 0;color:var(--sub);font-size:.9rem}#offline{padding-bottom:1rem}#download{display:inline-block;margin:.6rem}#cached{font-size:.84rem}#voiceNotice{margin-top:.5rem}#phone-setup{margin-bottom:.55rem}#phone-setup p{margin:0 0 .85rem}#voiceResult:not(:empty){margin-top:.65rem;color:var(--accent)}#voiceResult:empty{display:none}#recordings{scroll-margin-top:20rem}
 [hidden]{display:none!important}
 @media(max-width:540px){main,nav{padding-inline:.82rem}nav{gap:.65rem;font-size:.83rem}nav strong{font-size:.98rem}.top{margin:1rem 0;gap:.65rem}.upload{width:100%;max-width:none}.desk,.reading{padding:.8rem;margin:.78rem 0}.buttons{gap:.32rem}.buttons button{font-size:.92rem}.bar{font-size:.85rem;gap:.25rem}.turn button{flex:1;padding-inline:.25rem}.tools>label:first-child{flex:1 1 8rem}.turn label{max-width:7rem}#passage,#source{font-size:1.18rem}#passage{scroll-margin-top:16rem}}
 @media(max-height:650px){.desk{position:static}}@media(prefers-color-scheme:dark){:root{--paper:#121e22;--bg:#192c31;--ink:#eff5f5;--sub:#bcd1d0;--line:#4b6061;--accent:#8be3c7;--wash:#234542;--warn:#ffab8b}}
@@ -45,12 +45,21 @@ var SREfeature={locale:"en",domain:"clearspeak",style:"Fraction_GeneralEndFrac",
 <main><noscript>Turn on JavaScript for device speech, or <a href="audio/listen.mp3">listen to the recorded passages</a>.</noscript>
 <section class="top"><div><h1>Listen on your device</h1><p class="intro">Choose a voice installed on this device. Try a passage or open a book. Files stay on this device.</p></div>
 <div class="upload"><label for="file">Open a file</label><input id="file" type="file" accept=".epub,.html,.htm,.xhtml,.xml,.mml,.json,.txt,application/epub+zip,text/html,application/xhtml+xml,text/plain,application/json"><small>EPUB, HTML, MathML, text or speech script</small></div></section>
+<details id="phone-setup"><summary>Phone setup · iPhone and Android</summary>
+<p>Try <strong>Listen</strong> first. If you hear the passage, you’re ready. No separate EPUB app or MathCAT installation is needed.</p>
+<p>If the QR code opened a preview, open the link in your browser. If no English voice appears, check the settings below while connected.</p>
+<p><strong>iPhone</strong> · Open in <a href="https://apps.apple.com/app/safari/id1146562112" rel="noopener noreferrer" target="_blank">Safari</a>. Go to Settings → Accessibility → <a href="https://support.apple.com/en-us/guide/iphone/iph96b214f0/ios" rel="noopener noreferrer" target="_blank">Read &amp; Speak</a> → Voices and choose an English voice. Some versions call this <a href="https://support.apple.com/en-us/111798" rel="noopener noreferrer" target="_blank">Spoken Content</a>.</p>
+<p><strong>Android</strong> · Open in <a href="https://play.google.com/store/apps/details?id=com.android.chrome" rel="noopener noreferrer" target="_blank">Chrome</a>. Search Settings for <a href="https://support.google.com/accessibility/android/answer/6006983?hl=en" rel="noopener noreferrer" target="_blank">Text-to-speech output</a>. Choose Install voice data for English. If you need a speech engine, try <a href="https://play.google.com/store/apps/details?id=com.google.android.tts" rel="noopener noreferrer" target="_blank">Speech Recognition &amp; Synthesis from Google</a>.</p>
+<p>Download a voice if prompted. Return here and refresh the list. Your browser may offer only some installed voices. Before a trip, try listening in airplane mode.</p>
+<button id="reloadVoices" type="button">Refresh voice list</button><p class="small" id="voiceResult" role="status"></p>
+<p>You can also <a href="player.html">play six recordings</a> without a speech engine. To keep them on this phone, use <a href="#recordings">Save six passages offline</a> while connected.</p>
+</details>
 <div class="row"><label for="chapter"><span id="booktitle">Six historical excerpts</span><select id="chapter"></select></label><button id="samples" hidden>Examples</button></div>
 <div id="alert" role="alert"></div>
 <section class="desk" aria-label="Speech controls">
 <div class="tools"><label>Voice on this device<select id="voices" disabled><option>Checking voices…</option></select></label>
 <label>Speed<select id="rate"><option value="0.7">0.7×</option><option value="0.85">0.85×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option><option value="1.5">1.5×</option><option value="1.8">1.8×</option></select></label></div>
-<div id="voiceNotice" class="small" role="status"></div>
+<div id="voiceNotice" class="small" hidden><a href="#phone-setup" id="showSetup">Set up a voice</a> · <a href="player.html">Play recordings</a></div>
 <div class="buttons"><button id="back" aria-label="Previous phrase">Back</button><button class="accent" id="play" disabled>Listen</button><button id="again" aria-label="Replay current phrase">Replay</button><button id="forward" aria-label="Next phrase">Next</button></div>
 <div class="bar"><span id="position"></span><label><input type="checkbox" id="detailed"> Detailed notation</label></div>
 <p class="small" id="progress" role="status"></p>
@@ -70,7 +79,7 @@ var SREfeature={locale:"en",domain:"clearspeak",style:"Fraction_GeneralEndFrac",
 <p id="storage" role="status">Checking whether this browser can save the reader.</p>
 <p>On your first visit, stay online until the reader is saved. Add this page to your home screen or bookmark it. Download a local voice in your phone’s speech settings and keep a copy of the book on the device. Open the saved page and test a passage in airplane mode. If installed as an app, open the app once while online too.</p>
 <p>The offline reader includes the six examples and the English speech rules. Open your own file again after closing the page. You can also save both recorded readings of the six passages here. The other recordings, EPUB and external links need a connection unless you download them separately. Browser storage can be cleared or evicted. No book or reading history is stored by this page.</p>
-<button id="reloadVoices">Refresh voice list</button> <a id="download" href="./index.html" download="mathematics-by-ear.html">Save standalone HTML</a></details>
+<a href="#phone-setup">Phone setup and voices</a> · <a id="download" href="./index.html" download="mathematics-by-ear.html">Save standalone HTML</a></details>
 <details><summary>What works with my own book?</summary>
 <p>Open a DRM-free EPUB, a page saved as HTML or XHTML, MathML, text or a JSON speech script from the converter. The reader reflows text and displays native MathML. It reads a book one section at a time. Complex layout, linked notes, tables, pictures, raw TeX, PDFs and scanned formulas need other preparation. Language-specific math rules here are English. Some devices may stop speech in the background.</p>
 <p>For the examples, the author’s definitions guide the reading. The converter uses MathCAT and stores the resulting words beside the formula. The same wording is recognized when the whole source EPUB matches one of these editions exactly. For other passages, Speech Rule Engine runs here on the device. Unknown raised marks are read as superscripts. Authors’ conventions can change within a book. Check the original whenever a reading matters.</p>
@@ -500,7 +509,13 @@ function voices(){
  else if(active)stop();
  if(!list.length)$('voices').append(new Option("No local voices found",""));
  $('voices').disabled=!list.length;
- $('voiceNotice').textContent=list.length?"":"Install an offline English voice in your speech settings and tap Refresh voice list below. You can still read the text and use the recorded examples.";
+ const english=list.filter(v=>/^en(?:[-_]|$)/i.test(v.lang)).length;
+ $('voiceNotice').hidden=english>0;
+ if($('voiceResult').textContent){
+   $('voiceResult').textContent=english
+    ?(english===1?"One local English voice is available.":english+" local English voices are available.")+" Choose a voice below and tap Listen."
+    :"This browser reports no local English voice. Check the voice download or try reopening the reader.";
+ }
  state();
 }
 function state(){
@@ -626,7 +641,16 @@ $('block').onchange=()=>{stop();render($('block').selectedIndex)};
 $('chapter').onchange=()=>choose($('chapter').selectedIndex);
 $('font').onclick=()=>{$('font').setAttribute("aria-pressed",String(document.body.classList.toggle("large")))};
 $('samples').onclick=()=>{loading++;install(demo)};
-$('reloadVoices').onclick=voices;
+$('reloadVoices').onclick=()=>{$('voiceResult').textContent="Checking voices…";voices()};
+function openSetup(){
+ const panel=$("phone-setup");
+ panel.open=true;
+ panel.querySelector("summary").focus({preventScroll:true});
+ panel.scrollIntoView({block:"start"});
+}
+for(const link of document.querySelectorAll('a[href="#phone-setup"]'))link.addEventListener("click",openSetup);
+if(location.hash==="#phone-setup")openSetup();
+window.addEventListener("hashchange",()=>{if(location.hash==="#phone-setup")openSetup()});
 for(const control of ['detailed','voices','rate'])$(control).onchange=()=>{
  const resume=active;stop();if(control==='detailed'&&rows.length)render(block,0);if(resume&&units.length)speak();
 };
