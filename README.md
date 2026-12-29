@@ -12,6 +12,8 @@ Open **Library** and tap **Save & open**. A direct book link also saves a copy. 
 
 ## Try it on your phone
 
+[Five checks to try on a phone](https://kokunoyumeto.github.io/mathematics-by-ear/phone.html) · [Open the reader](https://kokunoyumeto.github.io/mathematics-by-ear/)
+
 <a href="https://kokunoyumeto.github.io/mathematics-by-ear/"><img align="right" width="172" height="172" src="phone-reader.png" alt="Scan to open Mathematics by ear on your phone"></a>
 
 Scan the QR code or [open the reader](https://kokunoyumeto.github.io/mathematics-by-ear/). If the voice menu lists a local English voice, select it and tap **Listen**. The reader runs in your browser. You don’t need a separate EPUB app, MathCAT or a paid service.

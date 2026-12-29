@@ -38,7 +38,7 @@ def build():
         for n in ('META-INF/container.xml','META-INF/OFL-STIX-Two-Math.txt','EPUB/package.opf','EPUB/nav.xhtml','EPUB/en.xhtml','EPUB/de.xhtml','EPUB/sources.xhtml','EPUB/math.otf','EPUB/sample.css','EPUB/time.smil'):
             entry(n,(folder/n).read_bytes())
         entry("EPUB/read.mp3",(docs/"audio/Cantor-diagonal.mp3").read_bytes())
-    assets=['index.html','icon-192.png','icon-512.png','app.webmanifest']
+    assets=['index.html','icon-192.png','icon-512.png','app.webmanifest','phone.html']
     h=hashlib.sha256()
     for n in assets:h.update((docs/n).read_bytes())
     sw=(source/'offline.js').read_text(encoding="utf-8")
