@@ -1,6 +1,6 @@
 # Mathematics by ear
 
-**[Open the phone reader](https://kokunoyumeto.github.io/mathematics-by-ear/)** · [Listen to six passages](https://kokunoyumeto.github.io/mathematics-by-ear/player.html) · [Compare three readings](https://kokunoyumeto.github.io/mathematics-by-ear/comparison.html) · [Download Cantor’s read-along EPUB](https://kokunoyumeto.github.io/mathematics-by-ear/Cantor-listen.epub)
+**[Open the phone reader](https://kokunoyumeto.github.io/mathematics-by-ear/)** · [Listen to six passages](https://kokunoyumeto.github.io/mathematics-by-ear/player.html) · [Compare three readings](https://kokunoyumeto.github.io/mathematics-by-ear/comparison.html) · [Download Cantor’s read-along EPUB](https://kokunoyumeto.github.io/mathematics-by-ear/Cantor-listen.epub) · [Download complete Dedekind audiobook (M4B + MP3, 3h 37m)](https://github.com/KokunoYumeto/mathematics-by-ear/releases/tag/dedekind-booklets-2027-01-02)
 
 Follow the ideas in a mathematical text without keeping your eyes on a screen. When a symbol matters, replay the phrase, hear more of the notation, or look at the typeset formula. This is an experimental reader. You can try it on a phone without an account, a desktop or a paid speech service.
 
@@ -62,5 +62,3 @@ In a phone-sized Chromium browser we saved and reopened the eight initial catalo
 [Converter guide and limitations](GUIDE.md) · [How to add an author’s notation](CONTRIBUTING.md) · [Machine-readable catalogue](samples/catalog.json) · [Source texts and credits](SOURCES.md) · [Complete repository ZIP](https://github.com/KokunoYumeto/mathematics-by-ear/archive/refs/heads/main.zip)
 
 The public examples use AI-transcribed texts by Georg Cantor, Richard Dedekind, Georg Frobenius, Ernst Eduard Kummer, Felix Klein and Robert Fricke, and English AI translations. The project dedicates its own contributions to [CC0 1.0](LICENSE). Third-party software, the embedded font and voice materials retain their own [terms and credits](SOURCES.md).
-
-Generated under the coordination of Floris Alderliefste.
